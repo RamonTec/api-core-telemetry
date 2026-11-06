@@ -18,7 +18,7 @@ Orden recomendado: 001 → 002 → 003 → 004 → 005 → 006. 003 y 004 son in
 ## Fase 1 — tenancy ([phases/01-tenancy.md](../product/phases/01-tenancy.md))
 | Spec | Alcance | Requisitos | ADRs | Depende de | Estado |
 |------|---------|-----------|------|-----------|--------|
-| 007-platform-catalogs | Catálogo geográfico de Venezuela, rubros, versiones de términos | TEN-FR15, TEN-FR16 | 0002, 0004, 0005 | — | approved |
+| 007-platform-catalogs | Catálogo geográfico de Venezuela, rubros, versiones de términos | TEN-FR15, TEN-FR16 | 0002, 0004, 0005 | — | in-progress |
 | 008-tenant-model | Tablas y dominio del tenant, vendedores, aislamiento y acceso del operador de plataforma | TEN-FR3, TEN-FR7, TEN-NFR5 | 0002, PADR-004 | 007 | pending |
 | 009-outbox | Transacción + outbox, worker con reintentos e idempotencia | TEN-NFR3 | 0002 | — | pending |
 | 010-keycloak-admin | `IdentityProviderPort` + adaptador de la Admin API de Keycloak | TEN-FR4 | PADR-002, PADR-005 | 009 | pending |
