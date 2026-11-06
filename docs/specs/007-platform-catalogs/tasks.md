@@ -14,7 +14,7 @@ spec: 007-platform-catalogs
 | T06 | Caso de uso de editar rubro | T05 | done |
 | T07 | Casos de uso de términos | T02 | done |
 | T08 | Esquema Prisma y migración DDL de los catálogos | — | done |
-| T09 | Descargar la DPT del CNE a `prisma/data/` | — | todo |
+| T09 | Descargar la DPT del CNE a `prisma/data/` | — | done |
 | T10 | Script generador y migración de datos geográficos | T08, T09 | todo |
 | T11 | Repositorio Prisma de geografía | T03, T10 | todo |
 | T12 | Repositorio Prisma de rubros | T02, T08 | todo |

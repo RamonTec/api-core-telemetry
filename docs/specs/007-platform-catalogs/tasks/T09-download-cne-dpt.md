@@ -1,6 +1,6 @@
 ---
 id: 007-T09
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: []
 covers: [AC-1]
 ---
@@ -33,14 +33,14 @@ con su procedencia documentada.
    transformaciones aplicadas, exclusiones y **totales** de estados, municipios y parroquias del CSV.
 
 ## Archivos a crear/modificar
-- [ ] `prisma/data/venezuela-dpt-cne.csv` (nuevo, datos)
-- [ ] `prisma/data/README.md` (nuevo)
+- [x] `prisma/data/venezuela-dpt-cne.csv` (nuevo, datos)
+- [x] `prisma/data/README.md` (nuevo)
 
 ## Criterios de aceptación
-- [ ] **AC-1** — El CSV tiene 25 estados (23 + Distrito Capital + Dependencias Federales), ningún código de Embajadas,
+- [x] **AC-1** — El CSV tiene 25 estados (23 + Distrito Capital + Dependencias Federales), ningún código de Embajadas,
   códigos únicos por nivel y cada estado con su `iso_estado` de la lista; el README coincide con los conteos del CSV
   (comprobar con `cut`/`sort -u | wc -l`).
-- [ ] Distrito Capital → Libertador tiene 22 parroquias.
+- [x] Distrito Capital → Libertador tiene 22 parroquias.
 
 ## Fuera de alcance
 - Generar SQL (T10).
@@ -52,3 +52,4 @@ tail -n +2 prisma/data/venezuela-dpt-cne.csv | wc -l
 ```
 
 ## Handoff
+DPT adaptada a `prisma/data/venezuela-dpt-cne.csv` con 25 estados, 336 municipios y 1141 parroquias (Libertador con 22 parroquias) y códigos ISO 3166-2:VE oficiales. Documentada procedencia, exclusiones y totales en `prisma/data/README.md`. Verificado con `tail`, `cut`, `sort -u` y `pnpm check`. Desbloquea T10.
