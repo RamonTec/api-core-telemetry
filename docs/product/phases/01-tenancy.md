@@ -140,8 +140,9 @@ Morosidad (fase 4): a los 5 días de impago, solo lectura con el mismo mecanismo
 - **RN-11** — Alta asistida: solo `platform-operator`, canal `SALES`, vendedor **activo** obligatorio.
 - **RN-12** — Un tenant `SALES` tiene exactamente una asignación de vendedor vigente; el operador la cambia cerrando la
   vigente y abriendo otra. Lo ya comisionado no cambia de vendedor.
-- **RN-13** — Todo tenant activo tiene aceptada la versión vigente de los términos, aceptada por su titular (en el
-  formulario o, en alta asistida, en su primer inicio de sesión).
+- **RN-13** — Todo tenant activo tiene aceptada por su titular la versión de los términos que estaba vigente al
+  activarse (en el formulario o, en alta asistida, en su primer inicio de sesión). Una versión nueva no se vuelve a
+  aceptar: se avisa a los tenants activos para que la lean y pueden marcarla como leída.
 
 **Estados**
 - **RN-14** — Activa cuando el titular verifica el correo y hay términos aceptados.
@@ -253,6 +254,7 @@ y en la fase 1 todavía no hay GPS. Las tareas de GPS de suspensión, cierre y r
 | Rubro | Catálogo + texto libre; obligatorio solo para persona jurídica | Aceptada (2026-10-20) |
 | Dirección | Catálogo geográfico estado → municipio → parroquia | Aceptada (2026-10-20) |
 | Términos en alta asistida | Los acepta el titular en su primer inicio de sesión | Aceptada (2026-10-20) |
+| Versión nueva de términos | Publicación inmediata; los tenants activos no la re-aceptan, reciben aviso y la marcan como leída | Aceptada (2026-11-05) |
 | Altas sin verificar | `EXPIRED` a los 30 días; libera documento y correo | Aceptada (2026-10-20) |
 | Suspensión | Solo lectura + GPS deshabilitados | Aceptada (2026-10-20) |
 | Cierre | Titular u operador de plataforma, aun con deuda; el titular conserva acceso para pedir reactivación | Aceptada (2026-10-20) |
