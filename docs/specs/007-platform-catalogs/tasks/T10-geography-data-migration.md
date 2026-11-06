@@ -1,6 +1,6 @@
 ---
 id: 007-T10
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: [007-T08, 007-T09]
 covers: [AC-1]
 ---
@@ -38,15 +38,15 @@ Migración: `pnpm db:migrate:new venezuela_geography` crea la carpeta vacía; su
 No editar a mano el SQL generado.
 
 ## Archivos a crear/modificar
-- [ ] `scripts/generate-geography-migration.ts` (nuevo) + `scripts/generate-geography-migration.spec.ts`
-- [ ] `prisma/migrations/<timestamp>_venezuela_geography/migration.sql` (nuevo, generado)
+- [x] `scripts/generate-geography-migration.ts` (nuevo) + `scripts/generate-geography-migration.spec.ts`
+- [x] `prisma/migrations/<timestamp>_venezuela_geography/migration.sql` (nuevo, generado)
 
 ## Criterios de aceptación
-- [ ] **AC-1** — `parseDptCsv` sobre un CSV de prueba con 2 estados, 3 municipios y 5 parroquias devuelve los ids
+- [x] **AC-1** — `parseDptCsv` sobre un CSV de prueba con 2 estados, 3 municipios y 5 parroquias devuelve los ids
   compuestos esperados y sin duplicados; CSV con columna faltante o código no numérico → error con el número de línea.
-- [ ] **AC-1** — `toInsertSql` escapa `'` (p. ej. un nombre con apóstrofe) y es determinista (dos ejecuciones → mismo
+- [x] **AC-1** — `toInsertSql` escapa `'` (p. ej. un nombre con apóstrofe) y es determinista (dos ejecuciones → mismo
   texto).
-- [ ] **AC-1** — Tras `db:migrate:deploy`, `SELECT COUNT(*)` por tabla coincide con los totales del README.
+- [x] **AC-1** — Tras `db:migrate:deploy`, `SELECT COUNT(*)` por tabla coincide con los totales del README.
 
 ## Fuera de alcance
 - Repositorio (T11), e2e (T19).
@@ -60,3 +60,4 @@ pnpm check
 ```
 
 ## Handoff
+Script determinista `scripts/generate-geography-migration.ts` con test suite unitaria y CLI. Migración de datos `20261106122558_venezuela_geography` generada y aplicada en MySQL 8.4; conteos verificados (25 estados, 336 municipios, 1141 parroquias). `pnpm check` y `pnpm test:e2e` en verde. Desbloquea T11.
