@@ -1,6 +1,6 @@
 ---
 id: 007-T12
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: [007-T02, 007-T08]
 covers: [AC-6, AC-7, AC-8, AC-9]
 ---
@@ -37,14 +37,14 @@ export class PrismaIndustryRepository implements IndustryRepositoryPort {
 Test de integración `prisma-industry.repository.e2e-spec.ts` junto al repositorio; limpia `industry` en `beforeEach`.
 
 ## Archivos a crear/modificar
-- [ ] `src/modules/catalogs/infrastructure/outbound/prisma-industry.repository.ts` (nuevo) + `.e2e-spec.ts`
+- [x] `src/modules/catalogs/infrastructure/outbound/prisma-industry.repository.ts` (nuevo) + `.e2e-spec.ts`
 
 ## Criterios de aceptación
-- [ ] **AC-6** — `listActive` excluye inactivos y ordena por nombre; `listAll` los incluye.
-- [ ] **AC-7** — `create` + `findById` devuelve el mismo rubro activo.
-- [ ] **AC-8** — Crear `'Construcción'` y luego `'CONSTRUCCION'` → `IndustryAlreadyExistsError('name')`; mismo código →
+- [x] **AC-6** — `listActive` excluye inactivos y ordena por nombre; `listAll` los incluye.
+- [x] **AC-7** — `create` + `findById` devuelve el mismo rubro activo.
+- [x] **AC-8** — Crear `'Construcción'` y luego `'CONSTRUCCION'` → `IndustryAlreadyExistsError('name')`; mismo código →
   `('code')`; la tabla queda con una fila.
-- [ ] **AC-9** — `update` con `active: false` persiste y `findById` lo sigue devolviendo.
+- [x] **AC-9** — `update` con `active: false` persiste y `findById` lo sigue devolviendo.
 
 ## Fuera de alcance
 - Auditoría (en el caso de uso), HTTP.
@@ -57,3 +57,4 @@ pnpm check
 ```
 
 ## Handoff
+PrismaIndustryRepository implementa IndustryRepositoryPort traduciendo violaciones P2002 de MySQL/driverAdapter a IndustryAlreadyExistsError('code' | 'name') y mapeando mediante Industry.restore. Tests e2e con 7 aserciones cubren AC-6 a AC-9. Desbloquea T17.
