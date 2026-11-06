@@ -19,7 +19,7 @@ spec: 007-platform-catalogs
 | T11 | Repositorio Prisma de geografía | T03, T10 | done |
 | T12 | Repositorio Prisma de rubros | T02, T08 | done |
 | T13 | Repositorio Prisma de términos | T02, T08 | done |
-| T14 | DTOs: schemas zod de entrada y mappers de salida | T01, T02 | todo |
+| T14 | DTOs: schemas zod de entrada y mappers de salida | T01, T02 | done |
 | T15 | Controller público `/v1/catalogs` | T04, T05, T07, T14 | todo |
 | T16 | Controller del operador `/v1/platform` | T06, T07, T14 | todo |
 | T17 | Wiring del módulo y contrato de las rutas públicas | T11, T12, T13, T15 | todo |

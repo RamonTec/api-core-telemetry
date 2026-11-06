@@ -1,6 +1,6 @@
 ---
 id: 007-T14
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: [007-T01, 007-T02]
 covers: [AC-8, AC-12]
 ---
@@ -60,18 +60,18 @@ Cada schema exporta su tipo (`export type CreateIndustryDto = z.infer<typeof cre
 de `z.url` en `node_modules/zod` (no de memoria).
 
 ## Archivos a crear/modificar
-- [ ] `src/modules/catalogs/infrastructure/inbound/dto/geography.dto.ts` (nuevo) + `.spec.ts`
-- [ ] `src/modules/catalogs/infrastructure/inbound/dto/industry.dto.ts` (nuevo) + `.spec.ts`
-- [ ] `src/modules/catalogs/infrastructure/inbound/dto/terms-version.dto.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/infrastructure/inbound/dto/geography.dto.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/infrastructure/inbound/dto/industry.dto.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/infrastructure/inbound/dto/terms-version.dto.ts` (nuevo) + `.spec.ts`
 
 ## Criterios de aceptación
-- [ ] **AC-8** — `createIndustrySchema` rechaza campo desconocido (p. ej. `active`, `id`), código en minúsculas y nombre
+- [x] **AC-8** — `createIndustrySchema` rechaza campo desconocido (p. ej. `active`, `id`), código en minúsculas y nombre
   de 1 carácter; recorta espacios.
-- [ ] **AC-12** — `publishTermsVersionSchema` rechaza `http://`, URL > 500, huella no hex/mayúsculas/longitud ≠ 64 y
+- [x] **AC-12** — `publishTermsVersionSchema` rechaza `http://`, URL > 500, huella no hex/mayúsculas/longitud ≠ 64 y
   campos desconocidos (`publishedAt`).
-- [ ] `updateIndustrySchema` rechaza `{}` y `code`; ids geográficos `'0'`, `'abc'`, `'1000000'` rechazados; `'101'` →
+- [x] `updateIndustrySchema` rechaza `{}` y `code`; ids geográficos `'0'`, `'abc'`, `'1000000'` rechazados; `'101'` →
   `101`.
-- [ ] Los mappers no exponen campos extra (comparación con `toEqual` exacto).
+- [x] Los mappers no exponen campos extra (comparación con `toEqual` exacto).
 
 ## Fuera de alcance
 - Controllers (T15/T16).
@@ -83,3 +83,4 @@ pnpm check
 ```
 
 ## Handoff
+Schemas zod estrictos de entrada (con coercion en ids geográficos y validación https/sha256/uuid) y mappers de salida para geografía, rubros y términos. 29 tests unitarios cubren AC-8, AC-12 y validaciones adicionales. Desbloquea T15 y T16.
