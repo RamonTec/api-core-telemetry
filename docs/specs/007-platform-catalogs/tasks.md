@@ -16,7 +16,7 @@ spec: 007-platform-catalogs
 | T08 | Esquema Prisma y migración DDL de los catálogos | — | done |
 | T09 | Descargar la DPT del CNE a `prisma/data/` | — | done |
 | T10 | Script generador y migración de datos geográficos | T08, T09 | done |
-| T11 | Repositorio Prisma de geografía | T03, T10 | todo |
+| T11 | Repositorio Prisma de geografía | T03, T10 | done |
 | T12 | Repositorio Prisma de rubros | T02, T08 | todo |
 | T13 | Repositorio Prisma de términos | T02, T08 | todo |
 | T14 | DTOs: schemas zod de entrada y mappers de salida | T01, T02 | todo |

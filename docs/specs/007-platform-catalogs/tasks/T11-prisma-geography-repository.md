@@ -1,6 +1,6 @@
 ---
 id: 007-T11
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: [007-T03, 007-T10]
 covers: [AC-1, AC-2, AC-3, AC-5]
 ---
@@ -34,14 +34,14 @@ Test de integración contra MySQL: `prisma-geography.repository.e2e-spec.ts` jun
 `vitest.config.e2e.ts`, cuya global setup aplica las migraciones). Solo lectura: no limpia tablas.
 
 ## Archivos a crear/modificar
-- [ ] `src/modules/catalogs/infrastructure/outbound/prisma-geography.repository.ts` (nuevo) + `.e2e-spec.ts`
+- [x] `src/modules/catalogs/infrastructure/outbound/prisma-geography.repository.ts` (nuevo) + `.e2e-spec.ts`
 
 ## Criterios de aceptación
-- [ ] **AC-1** — `listStates()` devuelve tantos estados como dice el README, incluido `VE-W`.
-- [ ] **AC-2** — Los estados vienen ordenados por nombre.
-- [ ] **AC-3** — `listMunicipalities` del Distrito Capital → solo Libertador; `listParishes(Libertador)` → 22, por
+- [x] **AC-1** — `listStates()` devuelve tantos estados como dice el README, incluido `VE-W`.
+- [x] **AC-2** — Los estados vienen ordenados por nombre.
+- [x] **AC-3** — `listMunicipalities` del Distrito Capital → solo Libertador; `listParishes(Libertador)` → 22, por
   nombre; ids inexistentes → `null`.
-- [ ] **AC-5** — `findParish` devuelve parroquia, municipio y estado correctos; id inexistente → `null`.
+- [x] **AC-5** — `findParish` devuelve parroquia, municipio y estado correctos; id inexistente → `null`.
 
 ## Fuera de alcance
 - HTTP, caché.
@@ -54,3 +54,4 @@ pnpm check
 ```
 
 ## Handoff
+PrismaGeographyRepository implementa GeographyRepositoryPort mapeando modelos Prisma a tipos de dominio sobre MySQL real sin tenant (datos de plataforma). Tests e2e con 8 aserciones cubren AC-1, AC-2, AC-3 y AC-5. Desbloquea T17.
