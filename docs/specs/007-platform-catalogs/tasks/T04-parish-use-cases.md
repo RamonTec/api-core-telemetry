@@ -1,6 +1,6 @@
 ---
 id: 007-T04
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: [007-T03]
 covers: [AC-3, AC-4, AC-5]
 ---
@@ -31,13 +31,13 @@ export class GetParishUseCase {
 ```
 
 ## Archivos a crear/modificar
-- [ ] `src/modules/catalogs/application/use-cases/list-parishes.use-case.ts` (nuevo) + `.spec.ts`
-- [ ] `src/modules/catalogs/application/use-cases/get-parish.use-case.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/application/use-cases/list-parishes.use-case.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/application/use-cases/get-parish.use-case.ts` (nuevo) + `.spec.ts`
 
 ## Criterios de aceptación
-- [ ] **AC-3** — Devuelve solo las parroquias del municipio pedido, ordenadas por nombre.
-- [ ] **AC-4** — Municipio inexistente → `MunicipalityNotFoundError` (`NOT_FOUND`).
-- [ ] **AC-5** — `GetParishUseCase` devuelve parroquia, municipio y estado; parroquia inexistente → `ParishNotFoundError`.
+- [x] **AC-3** — Devuelve solo las parroquias del municipio pedido, ordenadas por nombre.
+- [x] **AC-4** — Municipio inexistente → `MunicipalityNotFoundError` (`NOT_FOUND`).
+- [x] **AC-5** — `GetParishUseCase` devuelve parroquia, municipio y estado; parroquia inexistente → `ParishNotFoundError`.
 
 ## Fuera de alcance
 - Adaptador Prisma (T11), HTTP (T15).
@@ -49,3 +49,4 @@ pnpm check
 ```
 
 ## Handoff
+Casos de uso `ListParishesUseCase` y `GetParishUseCase` completados y testeados con `FakeGeographyRepository`. Habilitado T15 cuando concluyan los restantes prerrequisitos.
