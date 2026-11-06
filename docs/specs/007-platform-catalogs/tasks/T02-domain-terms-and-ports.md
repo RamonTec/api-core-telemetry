@@ -1,6 +1,6 @@
 ---
 id: 007-T02
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: [007-T01]
 covers: [AC-11, AC-12]
 ---
@@ -50,13 +50,13 @@ export interface TermsVersionRepositoryPort {
 ```
 
 ## Archivos a crear/modificar
-- [ ] `src/modules/catalogs/domain/terms-version.ts` (nuevo) + `terms-version.spec.ts`
-- [ ] `src/modules/catalogs/application/ports/industry-repository.port.ts` (nuevo)
-- [ ] `src/modules/catalogs/application/ports/terms-version-repository.port.ts` (nuevo)
+- [x] `src/modules/catalogs/domain/terms-version.ts` (nuevo) + `terms-version.spec.ts`
+- [x] `src/modules/catalogs/application/ports/industry-repository.port.ts` (nuevo)
+- [x] `src/modules/catalogs/application/ports/terms-version-repository.port.ts` (nuevo)
 
 ## Criterios de aceptación
-- [ ] **AC-11** — `TermsVersion.publish` con datos válidos conserva `publishedAt` y los valores (versión recortada).
-- [ ] **AC-12** — URL `http://…`, URL relativa o de más de 500 → path `documentUrl`; huella con mayúsculas, de 63/65 caracteres o no hex → path `contentHash`; versión vacía o > 20 → path `version`.
+- [x] **AC-11** — `TermsVersion.publish` con datos válidos conserva `publishedAt` y los valores (versión recortada).
+- [x] **AC-12** — URL `http://…`, URL relativa o de más de 500 → path `documentUrl`; huella con mayúsculas, de 63/65 caracteres o no hex → path `contentHash`; versión vacía o > 20 → path `version`.
 
 ## Fuera de alcance
 - Fakes de los ports (los crea el task del caso de uso que los usa: T05, T07).
@@ -68,3 +68,4 @@ pnpm check
 ```
 
 ## Handoff
+Entidad `TermsVersion` implementada con validación de invariantes. Ports `IndustryRepositoryPort` y `TermsVersionRepositoryPort` definidos con sus tokens `Symbol`. Habilitados T05 y T07.
