@@ -1,6 +1,6 @@
 ---
 id: 007-T13
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: [007-T02, 007-T08]
 covers: [AC-11, AC-12, AC-13, AC-15]
 ---
@@ -32,14 +32,14 @@ Test de integración `prisma-terms-version.repository.e2e-spec.ts` junto al repo
 `beforeEach`.
 
 ## Archivos a crear/modificar
-- [ ] `src/modules/catalogs/infrastructure/outbound/prisma-terms-version.repository.ts` (nuevo) + `.e2e-spec.ts`
+- [x] `src/modules/catalogs/infrastructure/outbound/prisma-terms-version.repository.ts` (nuevo) + `.e2e-spec.ts`
 
 ## Criterios de aceptación
-- [ ] **AC-11** — `create` + `listAll` conserva todos los campos y `publishedAt` con milisegundos.
-- [ ] **AC-12** — Misma `version` dos veces → `TermsVersionAlreadyExistsError`; una sola fila.
-- [ ] **AC-13** — Con tres versiones de fechas distintas, `findCurrent` devuelve la más reciente; con dos de igual
+- [x] **AC-11** — `create` + `listAll` conserva todos los campos y `publishedAt` con milisegundos.
+- [x] **AC-12** — Misma `version` dos veces → `TermsVersionAlreadyExistsError`; una sola fila.
+- [x] **AC-13** — Con tres versiones de fechas distintas, `findCurrent` devuelve la más reciente; con dos de igual
   `publishedAt`, la de id mayor. Tabla vacía → `null`.
-- [ ] **AC-15** — `listAll` va de más reciente a más antigua.
+- [x] **AC-15** — `listAll` va de más reciente a más antigua.
 
 ## Fuera de alcance
 - HTTP, aviso a tenants.
@@ -52,3 +52,4 @@ pnpm check
 ```
 
 ## Handoff
+PrismaTermsVersionRepository implementa TermsVersionRepositoryPort ordenando versiones por publishedAt desc e id desc como desempate, traduciendo violaciones P2002 a TermsVersionAlreadyExistsError. Tests e2e con 6 aserciones cubren AC-11, AC-12, AC-13 y AC-15. Desbloquea T17.
