@@ -11,7 +11,7 @@ spec: 007-platform-catalogs
 | T03 | Port geográfico y casos de uso de estados y municipios | T01 | done |
 | T04 | Casos de uso de parroquias | T03 | done |
 | T05 | Casos de uso de listar y crear rubros | T02 | done |
-| T06 | Caso de uso de editar rubro | T05 | todo |
+| T06 | Caso de uso de editar rubro | T05 | done |
 | T07 | Casos de uso de términos | T02 | todo |
 | T08 | Esquema Prisma y migración DDL de los catálogos | — | todo |
 | T09 | Descargar la DPT del CNE a `prisma/data/` | — | todo |
