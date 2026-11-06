@@ -1,6 +1,6 @@
 ---
 id: 007-T08
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: []
 covers: [AC-1, AC-8, AC-11]
 ---
@@ -34,14 +34,14 @@ Modelos (nombres de tabla y columna en snake_case con `@@map`/`@map`; sin `tenan
   insensible a mayúsculas y acentos. Revisar en el SQL.
 
 ## Archivos a crear/modificar
-- [ ] `prisma/schema.prisma` (modificado)
-- [ ] `prisma/migrations/<timestamp>_platform_catalogs/migration.sql` (nuevo, generado con `pnpm db:migrate:new platform_catalogs` y revisado)
+- [x] `prisma/schema.prisma` (modificado)
+- [x] `prisma/migrations/<timestamp>_platform_catalogs/migration.sql` (nuevo, generado con `pnpm db:migrate:new platform_catalogs` y revisado)
 
 ## Criterios de aceptación
-- [ ] **AC-1** — Las 3 tablas geográficas existen con las FK y UQ de la tabla.
-- [ ] **AC-8** — Insertar a mano dos `industry` con `name` `'Construcción'` y `'construccion'` falla por `industry_name_key`.
-- [ ] **AC-11** — `terms_version` no tiene `updated_at`; `version` es única.
-- [ ] `pnpm db:generate` compila y `pnpm check` en verde.
+- [x] **AC-1** — Las 3 tablas geográficas existen con las FK y UQ de la tabla.
+- [x] **AC-8** — Insertar a mano dos `industry` con `name` `'Construcción'` y `'construccion'` falla por `industry_name_key`.
+- [x] **AC-11** — `terms_version` no tiene `updated_at`; `version` es única.
+- [x] `pnpm db:generate` compila y `pnpm check` en verde.
 
 ## Fuera de alcance
 - Datos geográficos (T10), repositorios.
@@ -56,3 +56,4 @@ pnpm test:infra:down
 ```
 
 ## Handoff
+Modelos `State`, `Municipality`, `Parish`, `Industry`, `TermsVersion` creados en `schema.prisma`. Migración `20261106115520_platform_catalogs` generada y probada sobre MySQL 8.4; verificado rechazo por `industry_name_key` insensible a acentos/mayúsculas (AC-8) y unicidad en `terms_version.version` (AC-11). Todo verde en `pnpm check` y `pnpm test:e2e`. Desbloquea T10, T12 y T13.
