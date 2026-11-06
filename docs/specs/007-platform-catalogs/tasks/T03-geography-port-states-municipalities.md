@@ -1,6 +1,6 @@
 ---
 id: 007-T03
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: [007-T01]
 covers: [AC-2, AC-3, AC-4]
 ---
@@ -47,15 +47,15 @@ export class FakeGeographyRepository implements GeographyRepositoryPort {
 Casos de uso: clases TS planas, sin decoradores ni auditoría (solo lectura).
 
 ## Archivos a crear/modificar
-- [ ] `src/modules/catalogs/application/ports/geography-repository.port.ts` (nuevo)
-- [ ] `src/modules/catalogs/application/use-cases/list-states.use-case.ts` (nuevo) + `.spec.ts`
-- [ ] `src/modules/catalogs/application/use-cases/list-municipalities.use-case.ts` (nuevo) + `.spec.ts`
-- [ ] `src/modules/catalogs/application/ports/__fakes__/geography-repository.fake.ts` (nuevo, soporte de test) + `.spec.ts`
+- [x] `src/modules/catalogs/application/ports/geography-repository.port.ts` (nuevo)
+- [x] `src/modules/catalogs/application/use-cases/list-states.use-case.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/application/use-cases/list-municipalities.use-case.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/application/ports/__fakes__/geography-repository.fake.ts` (nuevo, soporte de test) + `.spec.ts`
 
 ## Criterios de aceptación
-- [ ] **AC-2** — `ListStatesUseCase` devuelve los estados ordenados por nombre.
-- [ ] **AC-3** — `ListMunicipalitiesUseCase` devuelve solo los municipios de ese estado, ordenados por nombre (con datos de dos estados en el fake).
-- [ ] **AC-4** — Estado inexistente → `StateNotFoundError` (código `NOT_FOUND`).
+- [x] **AC-2** — `ListStatesUseCase` devuelve los estados ordenados por nombre.
+- [x] **AC-3** — `ListMunicipalitiesUseCase` devuelve solo los municipios de ese estado, ordenados por nombre (con datos de dos estados en el fake).
+- [x] **AC-4** — Estado inexistente → `StateNotFoundError` (código `NOT_FOUND`).
 
 ## Fuera de alcance
 - Parroquias (T04), adaptador Prisma (T11).
@@ -67,3 +67,4 @@ pnpm check
 ```
 
 ## Handoff
+Port `GeographyRepositoryPort`, fake `FakeGeographyRepository` y use cases `ListStatesUseCase` y `ListMunicipalitiesUseCase` implementados con ordenamiento y manejo de `StateNotFoundError`. Habilitado T04.

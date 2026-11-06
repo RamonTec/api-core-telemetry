@@ -8,7 +8,7 @@ spec: 007-platform-catalogs
 |------|--------|-----------|--------|
 | T01 | Dominio: geografía, rubro y errores del módulo | — | done |
 | T02 | Dominio de términos y ports de rubros y términos | T01 | done |
-| T03 | Port geográfico y casos de uso de estados y municipios | T01 | todo |
+| T03 | Port geográfico y casos de uso de estados y municipios | T01 | done |
 | T04 | Casos de uso de parroquias | T03 | todo |
 | T05 | Casos de uso de listar y crear rubros | T02 | todo |
 | T06 | Caso de uso de editar rubro | T05 | todo |
