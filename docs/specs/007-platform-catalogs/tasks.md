@@ -6,7 +6,7 @@ spec: 007-platform-catalogs
 
 | Task | Título | Depende de | Estado |
 |------|--------|-----------|--------|
-| T01 | Dominio: geografía, rubro y errores del módulo | — | todo |
+| T01 | Dominio: geografía, rubro y errores del módulo | — | done |
 | T02 | Dominio de términos y ports de rubros y términos | T01 | todo |
 | T03 | Port geográfico y casos de uso de estados y municipios | T01 | todo |
 | T04 | Casos de uso de parroquias | T03 | todo |

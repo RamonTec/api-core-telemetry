@@ -1,6 +1,6 @@
 ---
 id: 007-T01
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: []
 covers: [AC-7, AC-8, AC-9]
 ---
@@ -48,15 +48,15 @@ export class NotPlatformOperatorError extends DomainError { readonly code = 'FOR
 ```
 
 ## Archivos a crear/modificar
-- [ ] `src/modules/catalogs/domain/geography.ts` (nuevo)
-- [ ] `src/modules/catalogs/domain/industry.ts` (nuevo) + `industry.spec.ts`
-- [ ] `src/modules/catalogs/domain/errors.ts` (nuevo) + `errors.spec.ts`
+- [x] `src/modules/catalogs/domain/geography.ts` (nuevo)
+- [x] `src/modules/catalogs/domain/industry.ts` (nuevo) + `industry.spec.ts`
+- [x] `src/modules/catalogs/domain/errors.ts` (nuevo) + `errors.spec.ts`
 
 ## Criterios de aceptación
-- [ ] **AC-7** — `Industry.create` con código y nombre válidos devuelve un rubro activo con los valores recortados.
-- [ ] **AC-8** — Código vacío, con minúsculas o caracteres fuera de `[0-9A-Z.-]`, o de más de 20 → `ValidationError` con path `code`; nombre de menos de 2 o más de 120 tras recortar → path `name`. `"  Transporte   de carga "` queda `"Transporte de carga"`.
-- [ ] **AC-9** — `rename` y `setActive` devuelven una instancia nueva con el cambio y no mutan la original; `rename` valida igual que `create`.
-- [ ] Cada error tiene el `code` del contrato y `name` igual a su clase.
+- [x] **AC-7** — `Industry.create` con código y nombre válidos devuelve un rubro activo con los valores recortados.
+- [x] **AC-8** — Código vacío, con minúsculas o caracteres fuera de `[0-9A-Z.-]`, o de más de 20 → `ValidationError` con path `code`; nombre de menos de 2 o más de 120 tras recortar → path `name`. `"  Transporte   de carga "` queda `"Transporte de carga"`.
+- [x] **AC-9** — `rename` y `setActive` devuelven una instancia nueva con el cambio y no mutan la original; `rename` valida igual que `create`.
+- [x] Cada error tiene el `code` del contrato y `name` igual a su clase.
 
 ## Fuera de alcance
 - Términos (T02), ports y casos de uso.
@@ -68,3 +68,4 @@ pnpm check
 ```
 
 ## Handoff
+Tipos de geografía (`State`, `Municipality`, `Parish`, `ParishDetail`), entidad `Industry` con invariantes completas y todos los errores del módulo definidos en `src/modules/catalogs/domain/`. T02 y T03 pueden continuar directamente.
