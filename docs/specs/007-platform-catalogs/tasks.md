@@ -10,7 +10,7 @@ spec: 007-platform-catalogs
 | T02 | Dominio de términos y ports de rubros y términos | T01 | done |
 | T03 | Port geográfico y casos de uso de estados y municipios | T01 | done |
 | T04 | Casos de uso de parroquias | T03 | done |
-| T05 | Casos de uso de listar y crear rubros | T02 | todo |
+| T05 | Casos de uso de listar y crear rubros | T02 | done |
 | T06 | Caso de uso de editar rubro | T05 | todo |
 | T07 | Casos de uso de términos | T02 | todo |
 | T08 | Esquema Prisma y migración DDL de los catálogos | — | todo |

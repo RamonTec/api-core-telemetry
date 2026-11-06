@@ -1,6 +1,6 @@
 ---
 id: 007-T05
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: [007-T02]
 covers: [AC-6, AC-7, AC-8, AC-10]
 ---
@@ -56,16 +56,16 @@ export class FakeIndustryRepository implements IndustryRepositoryPort {
 ```
 
 ## Archivos a crear/modificar
-- [ ] `src/modules/catalogs/application/use-cases/list-active-industries.use-case.ts` (nuevo) + `.spec.ts`
-- [ ] `src/modules/catalogs/application/use-cases/list-industries.use-case.ts` (nuevo) + `.spec.ts`
-- [ ] `src/modules/catalogs/application/use-cases/create-industry.use-case.ts` (nuevo) + `.spec.ts`
-- [ ] `src/modules/catalogs/application/ports/__fakes__/industry-repository.fake.ts` (nuevo, soporte de test) + `.spec.ts`
+- [x] `src/modules/catalogs/application/use-cases/list-active-industries.use-case.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/application/use-cases/list-industries.use-case.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/application/use-cases/create-industry.use-case.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/application/ports/__fakes__/industry-repository.fake.ts` (nuevo, soporte de test) + `.spec.ts`
 
 ## Criterios de aceptación
-- [ ] **AC-6** — `ListActiveIndustriesUseCase` devuelve solo activos ordenados por nombre; `ListIndustriesUseCase` incluye inactivos.
-- [ ] **AC-7** — Crear con datos válidos guarda un rubro activo con id del generador y registra un evento `catalogs.industry.create` / `created` con `actor` = userId del operador y sin `tenantId`.
-- [ ] **AC-8** — Código o nombre repetido → `IndustryAlreadyExistsError`, nada guardado y evento con `conflict`.
-- [ ] **AC-10** — Actor `tenant-user` → `NotPlatformOperatorError` en listar todos y en crear (evento `forbidden`).
+- [x] **AC-6** — `ListActiveIndustriesUseCase` devuelve solo activos ordenados por nombre; `ListIndustriesUseCase` incluye inactivos.
+- [x] **AC-7** — Crear con datos válidos guarda un rubro activo con id del generador y registra un evento `catalogs.industry.create` / `created` con `actor` = userId del operador y sin `tenantId`.
+- [x] **AC-8** — Código o nombre repetido → `IndustryAlreadyExistsError`, nada guardado y evento con `conflict`.
+- [x] **AC-10** — Actor `tenant-user` → `NotPlatformOperatorError` en listar todos y en crear (evento `forbidden`).
 
 ## Fuera de alcance
 - Editar (T06), Prisma (T12), HTTP (T15/T16).
@@ -77,3 +77,4 @@ pnpm check
 ```
 
 ## Handoff
+Casos de uso `ListActiveIndustriesUseCase`, `ListIndustriesUseCase` y `CreateIndustryUseCase` (auditado con `runAudited`) implementados con `FakeIndustryRepository`. Habilitado T06.
