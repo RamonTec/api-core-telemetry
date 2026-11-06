@@ -1,6 +1,6 @@
 ---
 id: 007-T07
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: [007-T02]
 covers: [AC-11, AC-12, AC-13, AC-14, AC-15]
 ---
@@ -52,17 +52,17 @@ export class FakeTermsVersionRepository implements TermsVersionRepositoryPort {
 ```
 
 ## Archivos a crear/modificar
-- [ ] `src/modules/catalogs/application/use-cases/get-current-terms.use-case.ts` (nuevo) + `.spec.ts`
-- [ ] `src/modules/catalogs/application/use-cases/list-terms-versions.use-case.ts` (nuevo) + `.spec.ts`
-- [ ] `src/modules/catalogs/application/use-cases/publish-terms-version.use-case.ts` (nuevo) + `.spec.ts`
-- [ ] `src/modules/catalogs/application/ports/__fakes__/terms-version-repository.fake.ts` (nuevo, soporte de test) + `.spec.ts`
+- [x] `src/modules/catalogs/application/use-cases/get-current-terms.use-case.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/application/use-cases/list-terms-versions.use-case.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/application/use-cases/publish-terms-version.use-case.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/application/ports/__fakes__/terms-version-repository.fake.ts` (nuevo, soporte de test) + `.spec.ts`
 
 ## Criterios de aceptación
-- [ ] **AC-11** — Publicar guarda la versión con `publishedAt` = `clock.nowDate()` y la audita (`published`, sin `tenantId`).
-- [ ] **AC-12** — Versión repetida → `TermsVersionAlreadyExistsError` (`conflict`); URL/huella inválidas → `ValidationError` (`invalid`); nada guardado.
-- [ ] **AC-13** — Tras publicar v1 y luego v2 (reloj avanzado), `GetCurrentTermsUseCase` devuelve v2.
-- [ ] **AC-14** — Sin versiones → `NoCurrentTermsError` (`NOT_FOUND`).
-- [ ] **AC-15** — Lista de más reciente a más antigua con `currentId` de la primera; actor `tenant-user` → `NotPlatformOperatorError`.
+- [x] **AC-11** — Publicar guarda la versión con `publishedAt` = `clock.nowDate()` y la audita (`published`, sin `tenantId`).
+- [x] **AC-12** — Versión repetida → `TermsVersionAlreadyExistsError` (`conflict`); URL/huella inválidas → `ValidationError` (`invalid`); nada guardado.
+- [x] **AC-13** — Tras publicar v1 y luego v2 (reloj avanzado), `GetCurrentTermsUseCase` devuelve v2.
+- [x] **AC-14** — Sin versiones → `NoCurrentTermsError` (`NOT_FOUND`).
+- [x] **AC-15** — Lista de más reciente a más antigua con `currentId` de la primera; actor `tenant-user` → `NotPlatformOperatorError`.
 
 ## Fuera de alcance
 - Aviso a tenants de una versión nueva (spec 015), Prisma (T13), HTTP.
@@ -74,3 +74,4 @@ pnpm check
 ```
 
 ## Handoff
+Casos de uso `GetCurrentTermsUseCase`, `ListTermsVersionsUseCase` y `PublishTermsVersionUseCase` (con auditoría `runAudited`) implementados con `FakeTermsVersionRepository`. Habilitados T15 y T16 cuando concluyan sus restantes prerrequisitos.

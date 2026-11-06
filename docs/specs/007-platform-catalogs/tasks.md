@@ -12,7 +12,7 @@ spec: 007-platform-catalogs
 | T04 | Casos de uso de parroquias | T03 | done |
 | T05 | Casos de uso de listar y crear rubros | T02 | done |
 | T06 | Caso de uso de editar rubro | T05 | done |
-| T07 | Casos de uso de términos | T02 | todo |
+| T07 | Casos de uso de términos | T02 | done |
 | T08 | Esquema Prisma y migración DDL de los catálogos | — | todo |
 | T09 | Descargar la DPT del CNE a `prisma/data/` | — | todo |
 | T10 | Script generador y migración de datos geográficos | T08, T09 | todo |
