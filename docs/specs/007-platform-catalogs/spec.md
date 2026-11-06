@@ -2,7 +2,7 @@
 id: 007-platform-catalogs
 status: approved       # draft | approved | in-progress | done
 requirements: [TEN-FR15, TEN-FR16]
-adrs: [0002]
+adrs: [0002, 0004, 0005]
 ---
 
 # 007 — Catálogos de plataforma
