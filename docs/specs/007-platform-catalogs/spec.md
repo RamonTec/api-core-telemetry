@@ -1,6 +1,6 @@
 ---
 id: 007-platform-catalogs
-status: in-progress    # draft | approved | in-progress | done
+status: done           # draft | approved | in-progress | done
 requirements: [TEN-FR15, TEN-FR16]
 adrs: [0002, 0004, 0005]
 ---

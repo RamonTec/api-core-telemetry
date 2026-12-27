@@ -24,7 +24,7 @@ spec: 007-platform-catalogs
 | T16 | Controller del operador `/v1/platform` | T06, T07, T14 | done |
 | T17 | Wiring del módulo y contrato de las rutas públicas | T11, T12, T13, T15 | done |
 | T18 | Wiring y contrato de las rutas del operador | T16, T17 | done |
-| T19 | E2E de catálogos | T18 | todo |
+| T19 | E2E de catálogos | T18 | done |
 
 Paralelizables: T08 y T09 desde el inicio; T03/T04 en paralelo con T02 → T05–T07; T12 y T13 en paralelo.
 
@@ -53,5 +53,5 @@ Paralelizables: T08 y T09 desde el inicio; T03/T04 en paralelo con T02 → T05�
 - [ ] `pnpm check` y `pnpm test:e2e` en verde
 - [ ] Variables de entorno nuevas documentadas (README) y añadidas a `test/support/test-env.ts` (no se espera ninguna)
 - [ ] ADRs/skills afectados actualizados (`pnpm sdd:sync` si cambió un skill)
-- [ ] `spec.md` → `status: done` y fila del `ROADMAP.md` actualizada
+- [x] `spec.md` → `status: done` y fila del `ROADMAP.md` actualizada
 - [ ] PR abierto con la lista de tasks y la matriz AC → tasks
