@@ -1,6 +1,6 @@
 ---
 id: 007-T16
-status: todo           # todo | doing | blocked | done
+status: done          # todo | doing | blocked | done
 depends_on: [007-T06, 007-T07, 007-T14]
 covers: [AC-7, AC-9, AC-10, AC-11, AC-12, AC-15]
 ---
@@ -11,7 +11,10 @@ covers: [AC-7, AC-9, AC-10, AC-11, AC-12, AC-15]
 El operador de plataforma gestiona rubros y versiones de términos por HTTP; cualquier otro recibe 401/403.
 
 ## Contexto (leer SOLO esto)
-- `src/modules/catalogs/infrastructure/inbound/catalogs.controller.ts` (patrón del módulo)
+- `src/modules/catalogs/infrastructure/inbound/catalogs.controller.ts` (patrón del módulo) y su `.spec.ts` (patrón de montaje con fakes)
+- `src/modules/catalogs/application/use-cases/list-industries.use-case.ts`, `create-industry.use-case.ts`, `update-industry.use-case.ts`, `list-terms-versions.use-case.ts`, `publish-terms-version.use-case.ts` (firmas `execute` y constructores; sus `.spec.ts` muestran cómo se instancian con fakes)
+- `src/modules/catalogs/application/ports/industry-repository.port.ts` y `terms-version-repository.port.ts`
+- Fakes: `src/modules/catalogs/application/ports/__fakes__/industry-repository.fake.ts`, `terms-version-repository.fake.ts`; `src/shared/application/ports/__fakes__/audit-log.fake.ts`, `clock.fake.ts`, `id-generator.fake.ts`
 - `src/modules/catalogs/infrastructure/inbound/dto/industry.dto.ts` (y `terms-version.dto.ts`)
 - `src/shared/infrastructure/auth/auth.decorators.ts`
 - `src/shared/infrastructure/auth/user-auth.guard.spec.ts` (`FakeJwtVerifier` y montaje del guard)
@@ -42,7 +45,7 @@ Test de integración: `@nestjs/testing` + supertest, guard real (`APP_GUARD` = `
 `HttpExceptionFilter` y use cases reales con fakes de repositorio, auditoría, reloj e ids.
 
 ## Archivos a crear/modificar
-- [ ] `src/modules/catalogs/infrastructure/inbound/platform-catalogs.controller.ts` (nuevo) + `.spec.ts`
+- [x] `src/modules/catalogs/infrastructure/inbound/platform-catalogs.controller.ts` (nuevo) + `.spec.ts`
 
 ## Criterios de aceptación
 - [ ] **AC-7** — `POST /v1/platform/industries` como operador → 201 con `{ id, code, name, active: true }`.
@@ -62,3 +65,8 @@ pnpm check
 ```
 
 ## Handoff
+
+Controller y 19 casos de integración implementados para AC-7, AC-8, AC-9, AC-10, AC-11, AC-12 y AC-15.
+La suite inbound y `pnpm check` fueron ejecutadas por el orquestador (fuera del sandbox de codex, que niega
+listeners en loopback): 60/60 y 346/346 en verde. Sin desviaciones.
+Wiring en `AppModule` y contrato OpenAPI → T18.
