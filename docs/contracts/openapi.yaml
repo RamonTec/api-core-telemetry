@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: core-service
-  version: 0.2.0
+  version: 0.3.0
   summary: Business core of the telemetry platform.
   description: |
     core-service manages tenants, users, fleet (vehicles, GPS devices, drivers), billing and verticals.
@@ -11,6 +11,7 @@ servers:
 tags:
   - name: health
   - name: catalogs
+  - name: platform
 security:
   - keycloak: []
 paths:
@@ -212,6 +213,165 @@ paths:
                 $ref: '#/components/schemas/TermsVersion'
         '404':
           $ref: '#/components/responses/NotFound'
+  /v1/platform/industries:
+    get:
+      tags: [platform]
+      operationId: listPlatformIndustries
+      summary: List industries, including inactive industries
+      security:
+        - keycloak: []
+      x-required-roles: [platform-operator]
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+      responses:
+        '200':
+          description: Industries.
+          x-retryable: false
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: false
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Industry'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+    post:
+      tags: [platform]
+      operationId: createPlatformIndustry
+      summary: Create an industry
+      security:
+        - keycloak: []
+      x-required-roles: [platform-operator]
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateIndustry'
+      responses:
+        '201':
+          description: Industry created.
+          x-retryable: false
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Industry'
+        '400':
+          $ref: '#/components/responses/ValidationError'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '409':
+          $ref: '#/components/responses/Conflict'
+  /v1/platform/industries/{industryId}:
+    patch:
+      tags: [platform]
+      operationId: updatePlatformIndustry
+      summary: Update an industry's name or active status
+      security:
+        - keycloak: []
+      x-required-roles: [platform-operator]
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+        - name: industryId
+          in: path
+          required: true
+          schema:
+            $ref: '#/components/schemas/Industry/properties/id'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UpdateIndustry'
+      responses:
+        '200':
+          description: Industry updated.
+          x-retryable: false
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Industry'
+        '400':
+          $ref: '#/components/responses/ValidationError'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          $ref: '#/components/responses/Conflict'
+  /v1/platform/terms-versions:
+    get:
+      tags: [platform]
+      operationId: listPlatformTermsVersions
+      summary: List terms versions and identify the current version
+      security:
+        - keycloak: []
+      x-required-roles: [platform-operator]
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+      responses:
+        '200':
+          description: Terms versions.
+          x-retryable: false
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: false
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/TermsVersionListItem'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+    post:
+      tags: [platform]
+      operationId: publishPlatformTermsVersion
+      summary: Publish a terms version
+      security:
+        - keycloak: []
+      x-required-roles: [platform-operator]
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PublishTermsVersion'
+      responses:
+        '201':
+          description: Terms version published.
+          x-retryable: false
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TermsVersion'
+        '400':
+          $ref: '#/components/responses/ValidationError'
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '409':
+          $ref: '#/components/responses/Conflict'
 components:
   securitySchemes:
     keycloak:
@@ -271,6 +431,16 @@ components:
             properties:
               code:
                 const: NOT_FOUND
+    Conflict:
+      description: '`CONFLICT`: an industry with the same code or name, or a terms version with the same version, already exists.'
+      x-retryable: false
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorBody'
+            properties:
+              code:
+                const: CONFLICT
     InternalError:
       description: '`INTERNAL_ERROR`: unexpected error. Retry with backoff; report it if it persists.'
       x-retryable: true
@@ -382,6 +552,58 @@ components:
           type: string
         name:
           type: string
+    Industry:
+      type: object
+      additionalProperties: false
+      required: [id, code, name, active]
+      properties:
+        id:
+          $ref: '#/components/schemas/PublicIndustry/properties/id'
+        code:
+          $ref: '#/components/schemas/PublicIndustry/properties/code'
+        name:
+          $ref: '#/components/schemas/PublicIndustry/properties/name'
+        active:
+          type: boolean
+    CreateIndustry:
+      type: object
+      additionalProperties: false
+      required: [code, name]
+      properties:
+        code:
+          type: string
+          minLength: 1
+          maxLength: 20
+          pattern: '^[0-9A-Z.-]+$'
+        name:
+          type: string
+          minLength: 2
+          maxLength: 120
+    UpdateIndustry:
+      type: object
+      additionalProperties: false
+      minProperties: 1
+      properties:
+        name:
+          $ref: '#/components/schemas/CreateIndustry/properties/name'
+        active:
+          type: boolean
+    PublishTermsVersion:
+      type: object
+      additionalProperties: false
+      required: [version, documentUrl, contentHash]
+      properties:
+        version:
+          type: string
+          minLength: 1
+          maxLength: 20
+        documentUrl:
+          type: string
+          format: uri
+          pattern: '^[Hh][Tt][Tt][Pp][Ss]://'
+          maxLength: 500
+        contentHash:
+          $ref: '#/components/schemas/TermsVersion/properties/contentHash'
     TermsVersion:
       type: object
       additionalProperties: false
@@ -401,3 +623,20 @@ components:
         publishedAt:
           type: string
           format: date-time
+    TermsVersionListItem:
+      type: object
+      additionalProperties: false
+      required: [id, version, documentUrl, contentHash, publishedAt, current]
+      properties:
+        id:
+          $ref: '#/components/schemas/TermsVersion/properties/id'
+        version:
+          $ref: '#/components/schemas/TermsVersion/properties/version'
+        documentUrl:
+          $ref: '#/components/schemas/TermsVersion/properties/documentUrl'
+        contentHash:
+          $ref: '#/components/schemas/TermsVersion/properties/contentHash'
+        publishedAt:
+          $ref: '#/components/schemas/TermsVersion/properties/publishedAt'
+        current:
+          type: boolean
