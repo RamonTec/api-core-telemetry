@@ -1,6 +1,6 @@
 ---
 id: 007-T15
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: [007-T04, 007-T05, 007-T07, 007-T14]
 covers: [AC-2, AC-3, AC-4, AC-5, AC-6, AC-13, AC-14]
 ---
@@ -66,3 +66,7 @@ pnpm check
 ```
 
 ## Handoff
+- `CatalogsController` público (`@Public`) con las 6 rutas y `Cache-Control` en las 4 geográficas.
+- Test de integración con use cases reales sobre fakes de ports + `HttpExceptionFilter`.
+- Sin desviaciones; `pnpm check` en verde (45 archivos, 327 tests).
+- Pendiente: wiring en `AppModule` y OpenAPI (T17).
