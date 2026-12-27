@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: core-service
-  version: 0.1.0
+  version: 0.2.0
   summary: Business core of the telemetry platform.
   description: |
     core-service manages tenants, users, fleet (vehicles, GPS devices, drivers), billing and verticals.
@@ -10,6 +10,7 @@ servers:
     description: Inside the platform network (local stack)
 tags:
   - name: health
+  - name: catalogs
 security:
   - keycloak: []
 paths:
@@ -52,6 +53,165 @@ paths:
             application/json:
               schema:
                 $ref: '#/components/schemas/Readiness'
+  /v1/catalogs/states:
+    get:
+      tags: [catalogs]
+      operationId: listCatalogStates
+      summary: List states
+      security: []
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+      responses:
+        '200':
+          description: List states.
+          x-retryable: false
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: false
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/State'
+  /v1/catalogs/states/{stateId}/municipalities:
+    get:
+      tags: [catalogs]
+      operationId: listCatalogMunicipalities
+      summary: List municipalities in a state
+      security: []
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+        - name: stateId
+          in: path
+          required: true
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 999999
+      responses:
+        '200':
+          description: List municipalities in a state.
+          x-retryable: false
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: false
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Municipality'
+        '400':
+          $ref: '#/components/responses/ValidationError'
+        '404':
+          $ref: '#/components/responses/NotFound'
+  /v1/catalogs/municipalities/{municipalityId}/parishes:
+    get:
+      tags: [catalogs]
+      operationId: listCatalogParishes
+      summary: List parishes in a municipality
+      security: []
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+        - name: municipalityId
+          in: path
+          required: true
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 999999
+      responses:
+        '200':
+          description: List parishes in a municipality.
+          x-retryable: false
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: false
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Parish'
+        '400':
+          $ref: '#/components/responses/ValidationError'
+        '404':
+          $ref: '#/components/responses/NotFound'
+  /v1/catalogs/parishes/{parishId}:
+    get:
+      tags: [catalogs]
+      operationId: getCatalogParish
+      summary: Get a parish with its municipality and state
+      security: []
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+        - name: parishId
+          in: path
+          required: true
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 999999
+      responses:
+        '200':
+          description: Get a parish with its municipality and state.
+          x-retryable: false
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ParishDetail'
+        '400':
+          $ref: '#/components/responses/ValidationError'
+        '404':
+          $ref: '#/components/responses/NotFound'
+  /v1/catalogs/industries:
+    get:
+      tags: [catalogs]
+      operationId: listCatalogIndustries
+      summary: List active industries
+      security: []
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+      responses:
+        '200':
+          description: List active industries.
+          x-retryable: false
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: false
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/PublicIndustry'
+  /v1/catalogs/terms/current:
+    get:
+      tags: [catalogs]
+      operationId: getCurrentCatalogTerms
+      summary: Get the current terms version
+      security: []
+      parameters:
+        - $ref: '#/components/parameters/CorrelationId'
+      responses:
+        '200':
+          description: Get the current terms version.
+          x-retryable: false
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TermsVersion'
+        '404':
+          $ref: '#/components/responses/NotFound'
 components:
   securitySchemes:
     keycloak:
@@ -101,6 +261,16 @@ components:
             properties:
               code:
                 const: FORBIDDEN
+    NotFound:
+      description: '`NOT_FOUND`: the requested catalog resource does not exist.'
+      x-retryable: false
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorBody'
+            properties:
+              code:
+                const: NOT_FOUND
     InternalError:
       description: '`INTERNAL_ERROR`: unexpected error. Retry with backoff; report it if it persists.'
       x-retryable: true
@@ -146,3 +316,88 @@ components:
                 type: string
               message:
                 type: string
+    State:
+      type: object
+      additionalProperties: false
+      required: [id, isoCode, name]
+      properties:
+        id:
+          type: integer
+          minimum: 1
+          maximum: 999999
+        isoCode:
+          type: string
+        name:
+          type: string
+    Municipality:
+      type: object
+      additionalProperties: false
+      required: [id, stateId, name]
+      properties:
+        id:
+          type: integer
+          minimum: 1
+          maximum: 999999
+        stateId:
+          $ref: '#/components/schemas/State/properties/id'
+        name:
+          type: string
+    Parish:
+      type: object
+      additionalProperties: false
+      required: [id, municipalityId, name]
+      properties:
+        id:
+          type: integer
+          minimum: 1
+          maximum: 999999
+        municipalityId:
+          $ref: '#/components/schemas/Municipality/properties/id'
+        name:
+          type: string
+    ParishDetail:
+      type: object
+      additionalProperties: false
+      required: [id, municipalityId, name, municipality, state]
+      properties:
+        id:
+          $ref: '#/components/schemas/Parish/properties/id'
+        municipalityId:
+          $ref: '#/components/schemas/Parish/properties/municipalityId'
+        name:
+          type: string
+        municipality:
+          $ref: '#/components/schemas/Municipality'
+        state:
+          $ref: '#/components/schemas/State'
+    PublicIndustry:
+      type: object
+      additionalProperties: false
+      required: [id, code, name]
+      properties:
+        id:
+          type: string
+          format: uuid
+        code:
+          type: string
+        name:
+          type: string
+    TermsVersion:
+      type: object
+      additionalProperties: false
+      required: [id, version, documentUrl, contentHash, publishedAt]
+      properties:
+        id:
+          type: string
+          format: uuid
+        version:
+          type: string
+        documentUrl:
+          type: string
+          format: uri
+        contentHash:
+          type: string
+          pattern: '^[0-9a-f]{64}$'
+        publishedAt:
+          type: string
+          format: date-time

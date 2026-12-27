@@ -1,6 +1,6 @@
 ---
 id: 007-T17
-status: todo           # todo | doing | blocked | done
+status: done           # todo | doing | blocked | done
 depends_on: [007-T11, 007-T12, 007-T13, 007-T15]
 covers: [AC-2, AC-3, AC-6, AC-13]
 ---
@@ -47,12 +47,12 @@ de T14, `additionalProperties: false`); respuesta reutilizable `NotFound` con `E
 `integer, minimum 1, maximum 999999`.
 
 ## Archivos a crear/modificar
-- [ ] `src/modules/catalogs/catalogs.module.ts` (nuevo)
-- [ ] `src/app.module.ts` (modificado)
-- [ ] `docs/contracts/openapi.yaml` (modificado)
+- [x] `src/modules/catalogs/catalogs.module.ts` (nuevo)
+- [x] `src/app.module.ts` (modificado)
+- [x] `docs/contracts/openapi.yaml` (modificado)
 
 ## Criterios de aceptación
-- [ ] `test/contracts/routes.spec.ts` y `test/contracts/documents.spec.ts` en verde con las 6 rutas.
+- [x] `test/contracts/routes.spec.ts` y `test/contracts/documents.spec.ts` en verde con las 6 rutas.
 - [ ] **AC-2/AC-3/AC-6/AC-13** — Con la app completa (MySQL de test), `GET /v1/catalogs/states` sin token → 200 y
   respuesta conforme al contrato (`checkHttpContract`); prueba mínima añadida a `test/catalogs.e2e-spec.ts` (nuevo).
 
@@ -66,3 +66,10 @@ pnpm test:infra:up && pnpm test:e2e
 ```
 
 ## Handoff
+
+- Seis rutas públicas registradas y documentadas en OpenAPI 0.2.0 (AC-2, AC-3, AC-6, AC-13).
+- Verificación completa ejecutada por el orquestador en el host (fuera del sandbox de codex):
+  `pnpm check` 346/346 en verde y `pnpm test:infra:up && pnpm test:e2e` 48/48 en verde (7 archivos),
+  con las migraciones `platform_catalogs` y `venezuela_geography` aplicadas sobre MySQL 8.4 de test.
+- `test/catalogs.e2e-spec.ts` comprueba el 200 sin token y valida la respuesta con `checkHttpContract`.
+- Rutas del operador y su contrato → T18; batería e2e completa → T19.

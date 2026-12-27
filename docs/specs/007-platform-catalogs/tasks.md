@@ -22,7 +22,7 @@ spec: 007-platform-catalogs
 | T14 | DTOs: schemas zod de entrada y mappers de salida | T01, T02 | done |
 | T15 | Controller público `/v1/catalogs` | T04, T05, T07, T14 | done |
 | T16 | Controller del operador `/v1/platform` | T06, T07, T14 | done |
-| T17 | Wiring del módulo y contrato de las rutas públicas | T11, T12, T13, T15 | todo |
+| T17 | Wiring del módulo y contrato de las rutas públicas | T11, T12, T13, T15 | done |
 | T18 | Wiring y contrato de las rutas del operador | T16, T17 | todo |
 | T19 | E2E de catálogos | T18 | todo |
 
