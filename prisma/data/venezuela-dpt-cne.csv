@@ -1,0 +1,1142 @@
+cod_estado,iso_estado,estado,cod_municipio,municipio,cod_parroquia,parroquia
+01,VE-Z,Amazonas,01,Alto Orinoco,01,Alto Orinoco
+01,VE-Z,Amazonas,01,Alto Orinoco,02,Huachamacare Acanaña
+01,VE-Z,Amazonas,01,Alto Orinoco,03,Marawaka Toky Shamanaña
+01,VE-Z,Amazonas,01,Alto Orinoco,04,Mavaka Mavaka
+01,VE-Z,Amazonas,01,Alto Orinoco,05,Sierra Parima Parimabé
+01,VE-Z,Amazonas,02,Atabapo,01,Ucata Laja Lisa
+01,VE-Z,Amazonas,02,Atabapo,02,Yapacana Macuruco
+01,VE-Z,Amazonas,02,Atabapo,03,Caname Guarinuma
+01,VE-Z,Amazonas,03,Atures,01,Fernando Girón Tovar
+01,VE-Z,Amazonas,03,Atures,02,Luis Alberto Gómez
+01,VE-Z,Amazonas,03,Atures,03,Pahueña Limón de Parhueña
+01,VE-Z,Amazonas,03,Atures,04,Platanillal Platanillal
+01,VE-Z,Amazonas,04,Autana,01,Samariapo
+01,VE-Z,Amazonas,04,Autana,02,Sipapo
+01,VE-Z,Amazonas,04,Autana,03,Munduapo
+01,VE-Z,Amazonas,04,Autana,04,Guayapo
+01,VE-Z,Amazonas,05,Manapiare,01,Alto Ventuari
+01,VE-Z,Amazonas,05,Manapiare,02,Medio Ventuari
+01,VE-Z,Amazonas,05,Manapiare,03,Bajo Ventuari
+01,VE-Z,Amazonas,06,Maroa,01,Victorino
+01,VE-Z,Amazonas,06,Maroa,02,Comunidad
+01,VE-Z,Amazonas,07,Río Negro,01,Casiquiare
+01,VE-Z,Amazonas,07,Río Negro,02,Cocuy
+01,VE-Z,Amazonas,07,Río Negro,03,San Carlos de Río Negro
+01,VE-Z,Amazonas,07,Río Negro,04,Solano
+02,VE-B,Anzoátegui,01,Anaco,01,Anaco
+02,VE-B,Anzoátegui,01,Anaco,02,San Joaquín
+02,VE-B,Anzoátegui,02,Aragua,01,Cachipo
+02,VE-B,Anzoátegui,02,Aragua,02,Aragua de Barcelona
+02,VE-B,Anzoátegui,03,Manuel Ezequiel Bruzual,01,Clarines
+02,VE-B,Anzoátegui,03,Manuel Ezequiel Bruzual,02,Guanape
+02,VE-B,Anzoátegui,03,Manuel Ezequiel Bruzual,03,Sabana de Uchire
+02,VE-B,Anzoátegui,04,Diego Bautista Urbaneja,01,Lechería
+02,VE-B,Anzoátegui,04,Diego Bautista Urbaneja,02,El Morro
+02,VE-B,Anzoátegui,05,Fernando Peñalver,01,Puerto Píritu
+02,VE-B,Anzoátegui,05,Fernando Peñalver,02,San Miguel
+02,VE-B,Anzoátegui,05,Fernando Peñalver,03,Sucre
+02,VE-B,Anzoátegui,06,Francisco Del Carmen Carvajal,01,Valle de Guanape
+02,VE-B,Anzoátegui,06,Francisco Del Carmen Carvajal,02,Santa Bárbara
+02,VE-B,Anzoátegui,07,General Sir Arthur McGregor,01,El Chaparro
+02,VE-B,Anzoátegui,07,General Sir Arthur McGregor,02,Tomás Alfaro
+02,VE-B,Anzoátegui,07,General Sir Arthur McGregor,03,Calatrava
+02,VE-B,Anzoátegui,08,Guanta,01,Guanta
+02,VE-B,Anzoátegui,08,Guanta,02,Chorrerón
+02,VE-B,Anzoátegui,09,Independencia,01,Mamo
+02,VE-B,Anzoátegui,09,Independencia,02,Soledad
+02,VE-B,Anzoátegui,10,José Gregorio Monagas,01,Mapire
+02,VE-B,Anzoátegui,10,José Gregorio Monagas,02,Piar
+02,VE-B,Anzoátegui,10,José Gregorio Monagas,03,Santa Clara
+02,VE-B,Anzoátegui,10,José Gregorio Monagas,04,San Diego de Cabrutica
+02,VE-B,Anzoátegui,10,José Gregorio Monagas,05,Uverito
+02,VE-B,Anzoátegui,10,José Gregorio Monagas,06,Zuata
+02,VE-B,Anzoátegui,11,Juan Antonio Sotillo,01,Puerto La Cruz
+02,VE-B,Anzoátegui,11,Juan Antonio Sotillo,02,Pozuelos
+02,VE-B,Anzoátegui,12,Juan Manuel Cajigal,01,Onoto
+02,VE-B,Anzoátegui,12,Juan Manuel Cajigal,02,San Pablo
+02,VE-B,Anzoátegui,13,Libertad,01,San Mateo
+02,VE-B,Anzoátegui,13,Libertad,02,El Carito
+02,VE-B,Anzoátegui,13,Libertad,03,Santa Inés
+02,VE-B,Anzoátegui,13,Libertad,04,La Romereña
+02,VE-B,Anzoátegui,14,Francisco de Miranda,01,Atapirire
+02,VE-B,Anzoátegui,14,Francisco de Miranda,02,Boca del Pao
+02,VE-B,Anzoátegui,14,Francisco de Miranda,03,El Pao
+02,VE-B,Anzoátegui,14,Francisco de Miranda,04,Pariaguán
+02,VE-B,Anzoátegui,15,Pedro María Freites,01,Cantaura
+02,VE-B,Anzoátegui,15,Pedro María Freites,02,Libertador
+02,VE-B,Anzoátegui,15,Pedro María Freites,03,Santa Rosa
+02,VE-B,Anzoátegui,15,Pedro María Freites,04,Urica
+02,VE-B,Anzoátegui,16,Píritu,01,Píritu
+02,VE-B,Anzoátegui,16,Píritu,02,San Francisco
+02,VE-B,Anzoátegui,17,San José de Guanipa,01,San José de Guanipa
+02,VE-B,Anzoátegui,18,San Juan de Capistrano,01,Boca de Uchire
+02,VE-B,Anzoátegui,18,San Juan de Capistrano,02,Boca de Chávez
+02,VE-B,Anzoátegui,19,Santa Ana,01,Pueblo Nuevo
+02,VE-B,Anzoátegui,19,Santa Ana,02,Santa Ana
+02,VE-B,Anzoátegui,20,Simón Bolívar,01,Bergantín
+02,VE-B,Anzoátegui,20,Simón Bolívar,02,Caigua
+02,VE-B,Anzoátegui,20,Simón Bolívar,03,El Carmen
+02,VE-B,Anzoátegui,20,Simón Bolívar,04,El Pilar
+02,VE-B,Anzoátegui,20,Simón Bolívar,05,Naricual
+02,VE-B,Anzoátegui,20,Simón Bolívar,06,San Crsitóbal
+02,VE-B,Anzoátegui,21,Simón Rodríguez,01,Edmundo Barrios
+02,VE-B,Anzoátegui,21,Simón Rodríguez,02,Miguel Otero Silva
+03,VE-C,Apure,01,Achaguas,01,Achaguas
+03,VE-C,Apure,01,Achaguas,02,Apurito
+03,VE-C,Apure,01,Achaguas,03,El Yagual
+03,VE-C,Apure,01,Achaguas,04,Guachara
+03,VE-C,Apure,01,Achaguas,05,Mucuritas
+03,VE-C,Apure,01,Achaguas,06,Queseras del medio
+03,VE-C,Apure,02,Biruaca,01,Biruaca
+03,VE-C,Apure,03,Muñóz,01,Bruzual
+03,VE-C,Apure,03,Muñóz,02,Mantecal
+03,VE-C,Apure,03,Muñóz,03,Quintero
+03,VE-C,Apure,03,Muñóz,04,Rincón Hondo
+03,VE-C,Apure,03,Muñóz,05,San Vicente
+03,VE-C,Apure,04,Páez,01,Guasdualito
+03,VE-C,Apure,04,Páez,02,Aramendi
+03,VE-C,Apure,04,Páez,03,El Amparo
+03,VE-C,Apure,04,Páez,04,San Camilo
+03,VE-C,Apure,04,Páez,05,Urdaneta
+03,VE-C,Apure,05,Pedro Camejo,01,San Juan de Payara
+03,VE-C,Apure,05,Pedro Camejo,02,Codazzi
+03,VE-C,Apure,05,Pedro Camejo,03,Cunaviche
+03,VE-C,Apure,06,Rómulo Gallegos,01,Elorza
+03,VE-C,Apure,06,Rómulo Gallegos,02,La Trinidad
+03,VE-C,Apure,07,San Fernando,01,San Fernando
+03,VE-C,Apure,07,San Fernando,02,El Recreo
+03,VE-C,Apure,07,San Fernando,03,Peñalver
+03,VE-C,Apure,07,San Fernando,04,San Rafael de Atamaica
+04,VE-D,Aragua,01,Atanasio Girardot,01,Pedro José Ovalles
+04,VE-D,Aragua,01,Atanasio Girardot,02,Joaquín Crespo
+04,VE-D,Aragua,01,Atanasio Girardot,03,José Casanova Godoy
+04,VE-D,Aragua,01,Atanasio Girardot,04,Madre María de San José
+04,VE-D,Aragua,01,Atanasio Girardot,05,Andrés Eloy Blanco
+04,VE-D,Aragua,01,Atanasio Girardot,06,Los Tacarigua
+04,VE-D,Aragua,01,Atanasio Girardot,07,Las Delicias
+04,VE-D,Aragua,01,Atanasio Girardot,08,Choroní
+04,VE-D,Aragua,02,Bolívar,01,Bolívar
+04,VE-D,Aragua,03,Camatagua,01,Camatagua
+04,VE-D,Aragua,03,Camatagua,02,Carmen de Cura
+04,VE-D,Aragua,04,Francisco Linares Alcántara,01,Santa Rita
+04,VE-D,Aragua,04,Francisco Linares Alcántara,02,Francisco de Miranda
+04,VE-D,Aragua,04,Francisco Linares Alcántara,03,Moseñor Feliciano González
+04,VE-D,Aragua,05,José Ángel Lamas,01,Santa Cruz
+04,VE-D,Aragua,06,José Félix Ribas,01,José Félix Ribas
+04,VE-D,Aragua,06,José Félix Ribas,02,Castor Nieves Ríos
+04,VE-D,Aragua,06,José Félix Ribas,03,Las Guacamayas
+04,VE-D,Aragua,06,José Félix Ribas,04,Pao de Zárate
+04,VE-D,Aragua,06,José Félix Ribas,05,Zuata
+04,VE-D,Aragua,07,José Rafael Revenga,01,José Rafael Revenga
+04,VE-D,Aragua,08,Libertador,01,Palo Negro
+04,VE-D,Aragua,08,Libertador,02,San Martín de Porres
+04,VE-D,Aragua,09,Mario Briceño Iragorry,01,El Limón
+04,VE-D,Aragua,09,Mario Briceño Iragorry,02,Caña de Azúcar
+04,VE-D,Aragua,10,Ocumare de la Costa de Oro,01,Ocumare de la Costa
+04,VE-D,Aragua,11,San Casimiro,01,San Casimiro
+04,VE-D,Aragua,11,San Casimiro,02,Güiripa
+04,VE-D,Aragua,11,San Casimiro,03,Ollas de Caramacate
+04,VE-D,Aragua,11,San Casimiro,04,Valle Morín
+04,VE-D,Aragua,12,San Sebastián,01,San Sebastían
+04,VE-D,Aragua,13,Santiago Mariño,01,Turmero
+04,VE-D,Aragua,13,Santiago Mariño,02,Arevalo Aponte
+04,VE-D,Aragua,13,Santiago Mariño,03,Chuao
+04,VE-D,Aragua,13,Santiago Mariño,04,Samán de Güere
+04,VE-D,Aragua,13,Santiago Mariño,05,Alfredo Pacheco Miranda
+04,VE-D,Aragua,14,Santos Michelena,01,Santos Michelena
+04,VE-D,Aragua,14,Santos Michelena,02,Tiara
+04,VE-D,Aragua,15,Sucre,01,Cagua
+04,VE-D,Aragua,15,Sucre,02,Bella Vista
+04,VE-D,Aragua,16,Tovar,01,Tovar
+04,VE-D,Aragua,17,Urdaneta,01,Urdaneta
+04,VE-D,Aragua,17,Urdaneta,02,Las Peñitas
+04,VE-D,Aragua,17,Urdaneta,03,San Francisco de Cara
+04,VE-D,Aragua,17,Urdaneta,04,Taguay
+04,VE-D,Aragua,18,Zamora,01,Zamora
+04,VE-D,Aragua,18,Zamora,02,Magdaleno
+04,VE-D,Aragua,18,Zamora,03,San Francisco de Asís
+04,VE-D,Aragua,18,Zamora,04,Valles de Tucutunemo
+04,VE-D,Aragua,18,Zamora,05,Augusto Mijares
+05,VE-E,Barinas,01,Alberto Arvelo Torrealba,01,Sabaneta
+05,VE-E,Barinas,01,Alberto Arvelo Torrealba,02,Juan Antonio Rodríguez Domínguez
+05,VE-E,Barinas,02,Andrés Eloy Blanco,01,El Cantón
+05,VE-E,Barinas,02,Andrés Eloy Blanco,02,Santa Cruz de Guacas
+05,VE-E,Barinas,02,Andrés Eloy Blanco,03,Puerto Vivas
+05,VE-E,Barinas,03,Antonio José de Sucre,01,Ticoporo
+05,VE-E,Barinas,03,Antonio José de Sucre,02,Nicolás Pulido
+05,VE-E,Barinas,03,Antonio José de Sucre,03,Andrés Bello
+05,VE-E,Barinas,04,Arismendi,01,Arismendi
+05,VE-E,Barinas,04,Arismendi,02,Guadarrama
+05,VE-E,Barinas,04,Arismendi,03,La Unión
+05,VE-E,Barinas,04,Arismendi,04,San Antonio
+05,VE-E,Barinas,05,Barinas,01,Barinas
+05,VE-E,Barinas,05,Barinas,02,Alberto Arvelo Larriva
+05,VE-E,Barinas,05,Barinas,03,San Silvestre
+05,VE-E,Barinas,05,Barinas,04,Santa Inés
+05,VE-E,Barinas,05,Barinas,05,Santa Lucía
+05,VE-E,Barinas,05,Barinas,06,Torumos
+05,VE-E,Barinas,05,Barinas,07,El Carmen
+05,VE-E,Barinas,05,Barinas,08,Rómulo Betancourt
+05,VE-E,Barinas,05,Barinas,09,Corazón de Jesús
+05,VE-E,Barinas,05,Barinas,10,Ramón Ignacio Méndez
+05,VE-E,Barinas,05,Barinas,11,Alto Barinas
+05,VE-E,Barinas,05,Barinas,12,Manuel Palacio Fajardo
+05,VE-E,Barinas,05,Barinas,13,Juan Antonio Rodríguez Domínguez
+05,VE-E,Barinas,05,Barinas,14,Dominga Ortiz de Páez
+05,VE-E,Barinas,06,Bolívar,01,Barinitas
+05,VE-E,Barinas,06,Bolívar,02,Altamira de Cáceres
+05,VE-E,Barinas,06,Bolívar,03,Calderas
+05,VE-E,Barinas,07,Cruz Paredes,01,Barrancas
+05,VE-E,Barinas,07,Cruz Paredes,02,El Socorro
+05,VE-E,Barinas,07,Cruz Paredes,03,Mazparrito
+05,VE-E,Barinas,08,Ezequiel Zamora,01,Santa Bárbara
+05,VE-E,Barinas,08,Ezequiel Zamora,02,Pedro Briceño Méndez
+05,VE-E,Barinas,08,Ezequiel Zamora,03,Ramón Ignacio Méndez
+05,VE-E,Barinas,08,Ezequiel Zamora,04,José Ignacio del Pumar
+05,VE-E,Barinas,09,Obispos,01,Obispos
+05,VE-E,Barinas,09,Obispos,02,Guasimitos
+05,VE-E,Barinas,09,Obispos,03,El Real
+05,VE-E,Barinas,09,Obispos,04,La Luz
+05,VE-E,Barinas,10,Pedraza,01,Ciudad Bolívia
+05,VE-E,Barinas,10,Pedraza,02,José Ignacio Briceño
+05,VE-E,Barinas,10,Pedraza,03,José Félix Ribas
+05,VE-E,Barinas,10,Pedraza,04,Páez
+05,VE-E,Barinas,11,Rojas,01,Libertad
+05,VE-E,Barinas,11,Rojas,02,Dolores
+05,VE-E,Barinas,11,Rojas,03,Santa Rosa
+05,VE-E,Barinas,11,Rojas,04,Palacio Fajardo
+05,VE-E,Barinas,12,Sosa,01,Ciudad de Nutrias
+05,VE-E,Barinas,12,Sosa,02,El Regalo
+05,VE-E,Barinas,12,Sosa,03,Puerto Nutrias
+05,VE-E,Barinas,12,Sosa,04,Santa Catalina
+06,VE-F,Bolívar,01,Caroní,01,Cachamay
+06,VE-F,Bolívar,01,Caroní,02,Chirica
+06,VE-F,Bolívar,01,Caroní,03,Dalla Costa
+06,VE-F,Bolívar,01,Caroní,04,Once de Abril
+06,VE-F,Bolívar,01,Caroní,05,Simón Bolívar
+06,VE-F,Bolívar,01,Caroní,06,Unare
+06,VE-F,Bolívar,01,Caroní,07,Universidad
+06,VE-F,Bolívar,01,Caroní,08,Vista al Sol
+06,VE-F,Bolívar,01,Caroní,09,Pozo Verde
+06,VE-F,Bolívar,01,Caroní,10,Yocoima
+06,VE-F,Bolívar,01,Caroní,11,5 de Julio
+06,VE-F,Bolívar,02,Cedeño,01,Cedeño
+06,VE-F,Bolívar,02,Cedeño,02,Altagracia
+06,VE-F,Bolívar,02,Cedeño,03,Ascensión Farreras
+06,VE-F,Bolívar,02,Cedeño,04,Guaniamo
+06,VE-F,Bolívar,02,Cedeño,05,La Urbana
+06,VE-F,Bolívar,02,Cedeño,06,Pijiguaos
+06,VE-F,Bolívar,03,El Callao,01,El Callao
+06,VE-F,Bolívar,04,Gran Sabana,01,Gran Sabana
+06,VE-F,Bolívar,04,Gran Sabana,02,Ikabarú
+06,VE-F,Bolívar,05,Heres,01,Catedral
+06,VE-F,Bolívar,05,Heres,02,Zea
+06,VE-F,Bolívar,05,Heres,03,Orinoco
+06,VE-F,Bolívar,05,Heres,04,José Antonio Páez
+06,VE-F,Bolívar,05,Heres,05,Marhuanta
+06,VE-F,Bolívar,05,Heres,06,Agua Salada
+06,VE-F,Bolívar,05,Heres,07,Vista Hermosa
+06,VE-F,Bolívar,05,Heres,08,La Sabanita
+06,VE-F,Bolívar,05,Heres,09,Panapana
+06,VE-F,Bolívar,06,Piar,01,Andrés Eloy Blanco
+06,VE-F,Bolívar,06,Piar,02,Pedro Cova
+06,VE-F,Bolívar,07,Angostura (Raúl Leoni),01,Raúl Leoni
+06,VE-F,Bolívar,07,Angostura (Raúl Leoni),02,Barceloneta
+06,VE-F,Bolívar,07,Angostura (Raúl Leoni),03,Santa Bárbara
+06,VE-F,Bolívar,07,Angostura (Raúl Leoni),04,San Francisco
+06,VE-F,Bolívar,08,Roscio,01,Roscio
+06,VE-F,Bolívar,08,Roscio,02,Salóm
+06,VE-F,Bolívar,09,Sifontes,01,Sifontes
+06,VE-F,Bolívar,09,Sifontes,02,Dalla Costa
+06,VE-F,Bolívar,09,Sifontes,03,San Isidro
+06,VE-F,Bolívar,10,Sucre,01,Sucre
+06,VE-F,Bolívar,10,Sucre,02,Aripao
+06,VE-F,Bolívar,10,Sucre,03,Guarataro
+06,VE-F,Bolívar,10,Sucre,04,Las Majadas
+06,VE-F,Bolívar,10,Sucre,05,Moitaco
+06,VE-F,Bolívar,11,Padre Pedro Chien,01,Padre Pedro Chien
+06,VE-F,Bolívar,11,Padre Pedro Chien,02,Río Grande
+07,VE-G,Carabobo,01,Bejuma,01,Bejuma
+07,VE-G,Carabobo,01,Bejuma,02,Canoabo
+07,VE-G,Carabobo,01,Bejuma,03,Simón Bolívar
+07,VE-G,Carabobo,02,Carlos Arvelo,01,Güigüe
+07,VE-G,Carabobo,02,Carlos Arvelo,02,Carabobo
+07,VE-G,Carabobo,02,Carlos Arvelo,03,Tacarigua
+07,VE-G,Carabobo,03,Diego Ibarra,01,Mariara
+07,VE-G,Carabobo,03,Diego Ibarra,02,Aguas Calientes
+07,VE-G,Carabobo,04,Guacara,01,Ciudad Alianza
+07,VE-G,Carabobo,04,Guacara,02,Guacara
+07,VE-G,Carabobo,04,Guacara,03,Yagua
+07,VE-G,Carabobo,05,Juan José Mora,01,Morón
+07,VE-G,Carabobo,05,Juan José Mora,02,Yagua
+07,VE-G,Carabobo,06,Libertador,01,Tocuyito
+07,VE-G,Carabobo,06,Libertador,02,Independencia
+07,VE-G,Carabobo,07,Los Guayos,01,Los Guayos
+07,VE-G,Carabobo,08,Miranda,01,Miranda
+07,VE-G,Carabobo,09,Montalbán,01,Montalbán
+07,VE-G,Carabobo,10,Naguanagua,01,Naguanagua
+07,VE-G,Carabobo,11,Puerto Cabello,01,Bartolomé Salóm
+07,VE-G,Carabobo,11,Puerto Cabello,02,Democracia
+07,VE-G,Carabobo,11,Puerto Cabello,03,Fraternidad
+07,VE-G,Carabobo,11,Puerto Cabello,04,Goaigoaza
+07,VE-G,Carabobo,11,Puerto Cabello,05,Juan José Flores
+07,VE-G,Carabobo,11,Puerto Cabello,06,Unión
+07,VE-G,Carabobo,11,Puerto Cabello,07,Borburata
+07,VE-G,Carabobo,11,Puerto Cabello,08,Patanemo
+07,VE-G,Carabobo,12,San Diego,01,San Diego
+07,VE-G,Carabobo,13,San Joaquín,01,San Joaquín
+07,VE-G,Carabobo,14,Valencia,01,Candelaria
+07,VE-G,Carabobo,14,Valencia,02,Catedral
+07,VE-G,Carabobo,14,Valencia,03,El Socorro
+07,VE-G,Carabobo,14,Valencia,04,Miguel Peña
+07,VE-G,Carabobo,14,Valencia,05,Rafael Urdaneta
+07,VE-G,Carabobo,14,Valencia,06,San Blas
+07,VE-G,Carabobo,14,Valencia,07,San José
+07,VE-G,Carabobo,14,Valencia,08,Santa Rosa
+07,VE-G,Carabobo,14,Valencia,09,Negro Primero
+08,VE-H,Cojedes,01,Anzoátegui,01,Cojedes
+08,VE-H,Cojedes,01,Anzoátegui,02,Juan de Mata Suárez
+08,VE-H,Cojedes,02,Tinaquillo,01,Tinaquillo
+08,VE-H,Cojedes,03,Girardot,01,El Baúl
+08,VE-H,Cojedes,03,Girardot,02,Sucre
+08,VE-H,Cojedes,04,Lima Blanco,01,La Aguadita
+08,VE-H,Cojedes,04,Lima Blanco,02,Macapo
+08,VE-H,Cojedes,05,Pao de San Juan Bautista,01,El Pao
+08,VE-H,Cojedes,06,Ricaurte,01,El Amparo
+08,VE-H,Cojedes,06,Ricaurte,02,Libertad de Cojedes
+08,VE-H,Cojedes,07,Rómulo Gallegos,01,Rómulo Gallegos
+08,VE-H,Cojedes,08,San Carlos,01,San Carlos de Austria
+08,VE-H,Cojedes,08,San Carlos,02,Juan Ángel Bravo
+08,VE-H,Cojedes,08,San Carlos,03,Manuel Manrique
+08,VE-H,Cojedes,09,Tinaco,01,General en Jefe José Laurencio Silva
+09,VE-Y,Delta Amacuro,01,Antonio Díaz,01,Curiapo
+09,VE-Y,Delta Amacuro,01,Antonio Díaz,02,Almirante Luis Brión
+09,VE-Y,Delta Amacuro,01,Antonio Díaz,03,Francisco Aniceto Lugo
+09,VE-Y,Delta Amacuro,01,Antonio Díaz,04,Manuel Renaud
+09,VE-Y,Delta Amacuro,01,Antonio Díaz,05,Padre Barral
+09,VE-Y,Delta Amacuro,01,Antonio Díaz,06,Santos de Abelgas
+09,VE-Y,Delta Amacuro,02,Casacoima,01,Imataca
+09,VE-Y,Delta Amacuro,02,Casacoima,02,Cinco de Julio
+09,VE-Y,Delta Amacuro,02,Casacoima,03,Juan Bautista Arismendi
+09,VE-Y,Delta Amacuro,02,Casacoima,04,Manuel Piar
+09,VE-Y,Delta Amacuro,02,Casacoima,05,Rómulo Gallegos
+09,VE-Y,Delta Amacuro,03,Pedernales,01,Pedernales
+09,VE-Y,Delta Amacuro,03,Pedernales,02,Luis Beltrán Prieto Figueroa
+09,VE-Y,Delta Amacuro,04,Tucupita,01,San José (Delta Amacuro)
+09,VE-Y,Delta Amacuro,04,Tucupita,02,José Vidal Marcano
+09,VE-Y,Delta Amacuro,04,Tucupita,03,Juan Millán
+09,VE-Y,Delta Amacuro,04,Tucupita,04,Leonardo Ruíz Pineda
+09,VE-Y,Delta Amacuro,04,Tucupita,05,Mariscal Antonio José de Sucre
+09,VE-Y,Delta Amacuro,04,Tucupita,06,Monseñor Argimiro García
+09,VE-Y,Delta Amacuro,04,Tucupita,07,San Rafael (Delta Amacuro)
+09,VE-Y,Delta Amacuro,04,Tucupita,08,Virgen del Valle
+10,VE-I,Falcón,01,Acosta,01,Capadare
+10,VE-I,Falcón,01,Acosta,02,La Pastora
+10,VE-I,Falcón,01,Acosta,03,Libertador
+10,VE-I,Falcón,01,Acosta,04,San Juan de los Cayos
+10,VE-I,Falcón,02,Bolívar,01,Aracua
+10,VE-I,Falcón,02,Bolívar,02,La Peña
+10,VE-I,Falcón,02,Bolívar,03,San Luis
+10,VE-I,Falcón,03,Buchivacoa,01,Bariro
+10,VE-I,Falcón,03,Buchivacoa,02,Borojó
+10,VE-I,Falcón,03,Buchivacoa,03,Capatárida
+10,VE-I,Falcón,03,Buchivacoa,04,Guajiro
+10,VE-I,Falcón,03,Buchivacoa,05,Seque
+10,VE-I,Falcón,03,Buchivacoa,06,Zazárida
+10,VE-I,Falcón,03,Buchivacoa,07,Valle de Eroa
+10,VE-I,Falcón,04,Cacique Manaure,01,Cacique Manaure
+10,VE-I,Falcón,05,Carirubana,01,Norte
+10,VE-I,Falcón,05,Carirubana,02,Carirubana
+10,VE-I,Falcón,05,Carirubana,03,Santa Ana
+10,VE-I,Falcón,05,Carirubana,04,Urbana Punta Cardón
+10,VE-I,Falcón,06,Colina,01,La Vela de Coro
+10,VE-I,Falcón,06,Colina,02,Acurigua
+10,VE-I,Falcón,06,Colina,03,Guaibacoa
+10,VE-I,Falcón,06,Colina,04,Las Calderas
+10,VE-I,Falcón,06,Colina,05,Macoruca
+10,VE-I,Falcón,07,Dabajuro,01,Dabajuro
+10,VE-I,Falcón,08,Democracia,01,Agua Clara
+10,VE-I,Falcón,08,Democracia,02,Avaria
+10,VE-I,Falcón,08,Democracia,03,Pedregal
+10,VE-I,Falcón,08,Democracia,04,Piedra Grande
+10,VE-I,Falcón,08,Democracia,05,Purureche
+10,VE-I,Falcón,09,Falcón,01,Adaure
+10,VE-I,Falcón,09,Falcón,02,Adícora
+10,VE-I,Falcón,09,Falcón,03,Baraived
+10,VE-I,Falcón,09,Falcón,04,Buena Vista
+10,VE-I,Falcón,09,Falcón,05,Jadacaquiva
+10,VE-I,Falcón,09,Falcón,06,El Vínculo
+10,VE-I,Falcón,09,Falcón,07,El Hato
+10,VE-I,Falcón,09,Falcón,08,Moruy
+10,VE-I,Falcón,09,Falcón,09,Pueblo Nuevo
+10,VE-I,Falcón,10,Federación,01,Agua Larga
+10,VE-I,Falcón,10,Federación,02,El Paují
+10,VE-I,Falcón,10,Federación,03,Independencia
+10,VE-I,Falcón,10,Federación,04,Mapararí
+10,VE-I,Falcón,10,Federación,05,Churuguara
+10,VE-I,Falcón,11,Jacura,01,Agua Linda
+10,VE-I,Falcón,11,Jacura,02,Araurima
+10,VE-I,Falcón,11,Jacura,03,Jacura
+10,VE-I,Falcón,12,José Laurencio Silva,01,Tucacas
+10,VE-I,Falcón,12,José Laurencio Silva,02,Boca de Aroa
+10,VE-I,Falcón,13,Los Taques,01,Los Taques
+10,VE-I,Falcón,13,Los Taques,02,Judibana
+10,VE-I,Falcón,14,Mauroa,01,Mene de Mauroa
+10,VE-I,Falcón,14,Mauroa,02,San Félix
+10,VE-I,Falcón,14,Mauroa,03,Casigua
+10,VE-I,Falcón,15,Miranda,01,Guzmán Guillermo
+10,VE-I,Falcón,15,Miranda,02,Mitare
+10,VE-I,Falcón,15,Miranda,03,Río Seco
+10,VE-I,Falcón,15,Miranda,04,Sabaneta
+10,VE-I,Falcón,15,Miranda,05,San Antonio
+10,VE-I,Falcón,15,Miranda,06,San Gabriel
+10,VE-I,Falcón,15,Miranda,07,Santa Ana
+10,VE-I,Falcón,16,Monseñor Iturriza,01,Boca del Tocuyo
+10,VE-I,Falcón,16,Monseñor Iturriza,02,Chichiriviche
+10,VE-I,Falcón,16,Monseñor Iturriza,03,Tocuyo de la Costa
+10,VE-I,Falcón,17,Palmasola,01,Palmasola
+10,VE-I,Falcón,18,Petit,01,Cabure
+10,VE-I,Falcón,18,Petit,02,Colina
+10,VE-I,Falcón,18,Petit,03,Curimagua
+10,VE-I,Falcón,19,Píritu,01,San José de la Costa
+10,VE-I,Falcón,19,Píritu,02,Píritu
+10,VE-I,Falcón,20,San Francisco,01,San Francisco
+10,VE-I,Falcón,21,Sucre,01,Sucre
+10,VE-I,Falcón,21,Sucre,02,Pecaya
+10,VE-I,Falcón,22,Tocópero,01,Tocópero
+10,VE-I,Falcón,23,Unión,01,El Charal
+10,VE-I,Falcón,23,Unión,02,Las Vegas del Tuy
+10,VE-I,Falcón,23,Unión,03,Santa Cruz de Bucaral
+10,VE-I,Falcón,24,Urumaco,01,Bruzual
+10,VE-I,Falcón,24,Urumaco,02,Urumaco
+10,VE-I,Falcón,25,Zamora,01,Puerto Cumarebo
+10,VE-I,Falcón,25,Zamora,02,La Ciénaga
+10,VE-I,Falcón,25,Zamora,03,La Soledad
+10,VE-I,Falcón,25,Zamora,04,Pueblo Cumarebo
+10,VE-I,Falcón,25,Zamora,05,Zazárida
+11,VE-J,Guárico,01,Camaguán,01,Camaguán
+11,VE-J,Guárico,01,Camaguán,02,Puerto Miranda
+11,VE-J,Guárico,01,Camaguán,03,Uverito
+11,VE-J,Guárico,02,Chaguaramas,01,Chaguaramas
+11,VE-J,Guárico,03,El Socorro,01,El Socorro
+11,VE-J,Guárico,04,José Félix Ribas,01,Tucupido
+11,VE-J,Guárico,04,José Félix Ribas,02,San Rafael de Laya
+11,VE-J,Guárico,05,José Tadeo Monagas,01,Altagracia de Orituco
+11,VE-J,Guárico,05,José Tadeo Monagas,02,San Rafael de Orituco
+11,VE-J,Guárico,05,José Tadeo Monagas,03,San Francisco Javier de Lezama
+11,VE-J,Guárico,05,José Tadeo Monagas,04,Paso Real de Macaira
+11,VE-J,Guárico,05,José Tadeo Monagas,05,Carlos Soublette
+11,VE-J,Guárico,05,José Tadeo Monagas,06,San Francisco de Macaira
+11,VE-J,Guárico,05,José Tadeo Monagas,07,Libertad de Orituco
+11,VE-J,Guárico,06,Juan Germán Roscio,01,Cantaclaro
+11,VE-J,Guárico,06,Juan Germán Roscio,02,San Juan de los Morros
+11,VE-J,Guárico,06,Juan Germán Roscio,03,Parapara
+11,VE-J,Guárico,07,Julián Mellado,01,El Sombrero
+11,VE-J,Guárico,07,Julián Mellado,02,Sosa
+11,VE-J,Guárico,08,Las Mercedes,01,Las Mercedes
+11,VE-J,Guárico,08,Las Mercedes,02,Cabruta
+11,VE-J,Guárico,08,Las Mercedes,03,Santa Rita de Manapire
+11,VE-J,Guárico,09,Leonardo Infante,01,Valle de la Pascua
+11,VE-J,Guárico,09,Leonardo Infante,02,Espino
+11,VE-J,Guárico,10,Pedro Zaraza,01,San José de Unare
+11,VE-J,Guárico,10,Pedro Zaraza,02,Zaraza
+11,VE-J,Guárico,11,Ortíz,01,San José de Tiznados
+11,VE-J,Guárico,11,Ortíz,02,San Francisco de Tiznados
+11,VE-J,Guárico,11,Ortíz,03,San Lorenzo de Tiznados
+11,VE-J,Guárico,11,Ortíz,04,Ortiz
+11,VE-J,Guárico,12,San Gerónimo de Guayabal,01,Guayabal
+11,VE-J,Guárico,12,San Gerónimo de Guayabal,02,Cazorla
+11,VE-J,Guárico,13,San José de Guaribe,01,San José de Guaribe
+11,VE-J,Guárico,13,San José de Guaribe,02,Uveral
+11,VE-J,Guárico,14,Santa María de Ipire,01,Santa María de Ipire
+11,VE-J,Guárico,14,Santa María de Ipire,02,Altamira
+11,VE-J,Guárico,15,Sebastián Francisco de Miranda,01,El Calvario
+11,VE-J,Guárico,15,Sebastián Francisco de Miranda,02,El Rastro
+11,VE-J,Guárico,15,Sebastián Francisco de Miranda,03,Guardatinajas
+11,VE-J,Guárico,15,Sebastián Francisco de Miranda,04,Capital Urbana Calabozo
+12,VE-K,Lara,01,Andrés Eloy Blanco,01,Quebrada Honda de Guache
+12,VE-K,Lara,01,Andrés Eloy Blanco,02,Pío Tamayo
+12,VE-K,Lara,01,Andrés Eloy Blanco,03,Yacambú
+12,VE-K,Lara,02,Crespo,01,Fréitez
+12,VE-K,Lara,02,Crespo,02,José María Blanco
+12,VE-K,Lara,03,Iribarren,01,Catedral
+12,VE-K,Lara,03,Iribarren,02,Concepción
+12,VE-K,Lara,03,Iribarren,03,El Cují
+12,VE-K,Lara,03,Iribarren,04,Juan de Villegas
+12,VE-K,Lara,03,Iribarren,05,Santa Rosa
+12,VE-K,Lara,03,Iribarren,06,Tamaca
+12,VE-K,Lara,03,Iribarren,07,Unión
+12,VE-K,Lara,03,Iribarren,08,Aguedo Felipe Alvarado
+12,VE-K,Lara,03,Iribarren,09,Buena Vista
+12,VE-K,Lara,03,Iribarren,10,Juárez
+12,VE-K,Lara,04,Jiménez,01,Juan Bautista Rodríguez
+12,VE-K,Lara,04,Jiménez,02,Cuara
+12,VE-K,Lara,04,Jiménez,03,Diego de Lozada
+12,VE-K,Lara,04,Jiménez,04,Paraíso de San José
+12,VE-K,Lara,04,Jiménez,05,San Miguel
+12,VE-K,Lara,04,Jiménez,06,Tintorero
+12,VE-K,Lara,04,Jiménez,07,José Bernardo Dorante
+12,VE-K,Lara,04,Jiménez,08,Coronel Mariano Peraza
+12,VE-K,Lara,05,Morán,01,Bolívar
+12,VE-K,Lara,05,Morán,02,Anzoátegui
+12,VE-K,Lara,05,Morán,03,Guarico
+12,VE-K,Lara,05,Morán,04,Hilario Luna y Luna
+12,VE-K,Lara,05,Morán,05,Humocaro Alto
+12,VE-K,Lara,05,Morán,06,Humocaro Bajo
+12,VE-K,Lara,05,Morán,07,La Candelaria
+12,VE-K,Lara,05,Morán,08,Morán
+12,VE-K,Lara,06,Palavecino,01,Cabudare
+12,VE-K,Lara,06,Palavecino,02,José Gregorio Bastidas
+12,VE-K,Lara,06,Palavecino,03,Agua Viva
+12,VE-K,Lara,07,Simón Planas,01,Sarare
+12,VE-K,Lara,07,Simón Planas,02,Buría
+12,VE-K,Lara,07,Simón Planas,03,Gustavo Vegas León
+12,VE-K,Lara,08,Torres,01,Trinidad Samuel
+12,VE-K,Lara,08,Torres,02,Antonio Díaz
+12,VE-K,Lara,08,Torres,03,Camacaro
+12,VE-K,Lara,08,Torres,04,Castañeda
+12,VE-K,Lara,08,Torres,05,Cecilio Zubillaga
+12,VE-K,Lara,08,Torres,06,Chiquinquirá
+12,VE-K,Lara,08,Torres,07,El Blanco
+12,VE-K,Lara,08,Torres,08,Espinoza de los Monteros
+12,VE-K,Lara,08,Torres,09,Lara
+12,VE-K,Lara,08,Torres,10,Las Mercedes
+12,VE-K,Lara,08,Torres,11,Manuel Morillo
+12,VE-K,Lara,08,Torres,12,Montaña Verde
+12,VE-K,Lara,08,Torres,13,Montes de Oca
+12,VE-K,Lara,08,Torres,14,Torres
+12,VE-K,Lara,08,Torres,15,Heriberto Arroyo
+12,VE-K,Lara,08,Torres,16,Reyes Vargas
+12,VE-K,Lara,08,Torres,17,Altagracia
+12,VE-K,Lara,09,Urdaneta,01,Siquisique
+12,VE-K,Lara,09,Urdaneta,02,Moroturo
+12,VE-K,Lara,09,Urdaneta,03,San Miguel
+12,VE-K,Lara,09,Urdaneta,04,Xaguas
+13,VE-L,Mérida,01,Alberto Adriani,01,Presidente Betancourt
+13,VE-L,Mérida,01,Alberto Adriani,02,Presidente Páez
+13,VE-L,Mérida,01,Alberto Adriani,03,Presidente Rómulo Gallegos
+13,VE-L,Mérida,01,Alberto Adriani,04,Gabriel Picón González
+13,VE-L,Mérida,01,Alberto Adriani,05,Héctor Amable Mora
+13,VE-L,Mérida,01,Alberto Adriani,06,José Nucete Sardi
+13,VE-L,Mérida,01,Alberto Adriani,07,Pulido Méndez
+13,VE-L,Mérida,02,Andrés Bello,01,La Azulita
+13,VE-L,Mérida,03,Antonio Pinto Salinas,01,Santa Cruz de Mora
+13,VE-L,Mérida,03,Antonio Pinto Salinas,02,Mesa Bolívar
+13,VE-L,Mérida,03,Antonio Pinto Salinas,03,Mesa de Las Palmas
+13,VE-L,Mérida,04,Aricagua,01,Aricagua
+13,VE-L,Mérida,04,Aricagua,02,San Antonio
+13,VE-L,Mérida,05,Arzobispo Chacón,01,Canagua
+13,VE-L,Mérida,05,Arzobispo Chacón,02,Capurí
+13,VE-L,Mérida,05,Arzobispo Chacón,03,Chacantá
+13,VE-L,Mérida,05,Arzobispo Chacón,04,El Molino
+13,VE-L,Mérida,05,Arzobispo Chacón,05,Guaimaral
+13,VE-L,Mérida,05,Arzobispo Chacón,06,Mucutuy
+13,VE-L,Mérida,05,Arzobispo Chacón,07,Mucuchachí
+13,VE-L,Mérida,06,Campo Elías,01,Fernández Peña
+13,VE-L,Mérida,06,Campo Elías,02,Matriz
+13,VE-L,Mérida,06,Campo Elías,03,Montalbán
+13,VE-L,Mérida,06,Campo Elías,04,Acequias
+13,VE-L,Mérida,06,Campo Elías,05,Jají
+13,VE-L,Mérida,06,Campo Elías,06,La Mesa
+13,VE-L,Mérida,06,Campo Elías,07,San José del Sur
+13,VE-L,Mérida,07,Caracciolo Parra Olmedo,01,Tucaní
+13,VE-L,Mérida,07,Caracciolo Parra Olmedo,02,Florencio Ramírez
+13,VE-L,Mérida,08,Cardenal Quintero,01,Santo Domingo
+13,VE-L,Mérida,08,Cardenal Quintero,02,Las Piedras
+13,VE-L,Mérida,09,Guaraque,01,Guaraque
+13,VE-L,Mérida,09,Guaraque,02,Mesa de Quintero
+13,VE-L,Mérida,09,Guaraque,03,Río Negro
+13,VE-L,Mérida,10,Julio César Salas,01,Arapuey
+13,VE-L,Mérida,10,Julio César Salas,02,Palmira
+13,VE-L,Mérida,11,Justo Briceño,01,San Cristóbal de Torondoy
+13,VE-L,Mérida,11,Justo Briceño,02,Torondoy
+13,VE-L,Mérida,12,Libertador,01,Antonio Spinetti Dini
+13,VE-L,Mérida,12,Libertador,02,Arias
+13,VE-L,Mérida,12,Libertador,03,Caracciolo Parra Pérez
+13,VE-L,Mérida,12,Libertador,04,Domingo Peña
+13,VE-L,Mérida,12,Libertador,05,El Llano
+13,VE-L,Mérida,12,Libertador,06,Gonzalo Picón Febres
+13,VE-L,Mérida,12,Libertador,07,Jacinto Plaza
+13,VE-L,Mérida,12,Libertador,08,Juan Rodríguez Suárez
+13,VE-L,Mérida,12,Libertador,09,Lasso de la Vega
+13,VE-L,Mérida,12,Libertador,10,Mariano Picón Salas
+13,VE-L,Mérida,12,Libertador,11,Milla
+13,VE-L,Mérida,12,Libertador,12,Osuna Rodríguez
+13,VE-L,Mérida,12,Libertador,13,Sagrario
+13,VE-L,Mérida,12,Libertador,14,El Morro
+13,VE-L,Mérida,12,Libertador,15,Los Nevados
+13,VE-L,Mérida,13,Miranda,01,Andrés Eloy Blanco
+13,VE-L,Mérida,13,Miranda,02,La Venta
+13,VE-L,Mérida,13,Miranda,03,Piñango
+13,VE-L,Mérida,13,Miranda,04,Timotes
+13,VE-L,Mérida,14,Obispo Ramos de Lora,01,Eloy Paredes
+13,VE-L,Mérida,14,Obispo Ramos de Lora,02,San Rafael de Alcázar
+13,VE-L,Mérida,14,Obispo Ramos de Lora,03,Santa Elena de Arenales
+13,VE-L,Mérida,15,Padre Noguera,01,Santa María de Caparo
+13,VE-L,Mérida,16,Pueblo Llano,01,Pueblo Llano
+13,VE-L,Mérida,17,Rangel,01,Cacute
+13,VE-L,Mérida,17,Rangel,02,La Toma
+13,VE-L,Mérida,17,Rangel,03,Mucuchíes
+13,VE-L,Mérida,17,Rangel,04,Mucurubá
+13,VE-L,Mérida,17,Rangel,05,San Rafael
+13,VE-L,Mérida,18,Rivas Dávila,01,Gerónimo Maldonado
+13,VE-L,Mérida,18,Rivas Dávila,02,Bailadores
+13,VE-L,Mérida,19,Santos Marquina,01,Tabay
+13,VE-L,Mérida,20,Sucre,01,Chiguará
+13,VE-L,Mérida,20,Sucre,02,Estánquez
+13,VE-L,Mérida,20,Sucre,03,Lagunillas
+13,VE-L,Mérida,20,Sucre,04,La Trampa
+13,VE-L,Mérida,20,Sucre,05,Pueblo Nuevo del Sur
+13,VE-L,Mérida,20,Sucre,06,San Juan
+13,VE-L,Mérida,21,Tovar,01,El Amparo
+13,VE-L,Mérida,21,Tovar,02,El Llano
+13,VE-L,Mérida,21,Tovar,03,San Francisco
+13,VE-L,Mérida,21,Tovar,04,Tovar
+13,VE-L,Mérida,22,Tulio Febres Cordero,01,Independencia
+13,VE-L,Mérida,22,Tulio Febres Cordero,02,María de la Concepción Palacios Blanco
+13,VE-L,Mérida,22,Tulio Febres Cordero,03,Nueva Bolivia
+13,VE-L,Mérida,22,Tulio Febres Cordero,04,Santa Apolonia
+13,VE-L,Mérida,23,Zea,01,Caño El Tigre
+13,VE-L,Mérida,23,Zea,02,Zea
+14,VE-M,Miranda,01,Acevedo,01,Aragüita
+14,VE-M,Miranda,01,Acevedo,02,Arévalo González
+14,VE-M,Miranda,01,Acevedo,03,Capaya
+14,VE-M,Miranda,01,Acevedo,04,Caucagua
+14,VE-M,Miranda,01,Acevedo,05,Panaquire
+14,VE-M,Miranda,01,Acevedo,06,Ribas
+14,VE-M,Miranda,01,Acevedo,07,El Café
+14,VE-M,Miranda,01,Acevedo,08,Marizapa
+14,VE-M,Miranda,02,Andrés Bello,01,Cumbo
+14,VE-M,Miranda,02,Andrés Bello,02,San José de Barlovento
+14,VE-M,Miranda,03,Baruta,01,El Cafetal
+14,VE-M,Miranda,03,Baruta,02,Las Minas
+14,VE-M,Miranda,03,Baruta,03,Nuestra Señora del Rosario
+14,VE-M,Miranda,04,Brión,01,Higuerote
+14,VE-M,Miranda,04,Brión,02,Curiepe
+14,VE-M,Miranda,04,Brión,03,Tacarigua de Brión
+14,VE-M,Miranda,05,Buroz,01,Mamporal
+14,VE-M,Miranda,06,Carrizal,01,Carrizal
+14,VE-M,Miranda,07,Chacao,01,Chacao
+14,VE-M,Miranda,08,Cristóbal Rojas,01,Charallave
+14,VE-M,Miranda,08,Cristóbal Rojas,02,Las Brisas
+14,VE-M,Miranda,09,El Hatillo,01,El Hatillo
+14,VE-M,Miranda,10,Guaicaipuro,01,Altagracia de la Montaña
+14,VE-M,Miranda,10,Guaicaipuro,02,Cecilio Acosta
+14,VE-M,Miranda,10,Guaicaipuro,03,Los Teques
+14,VE-M,Miranda,10,Guaicaipuro,04,El Jarillo
+14,VE-M,Miranda,10,Guaicaipuro,05,San Pedro
+14,VE-M,Miranda,10,Guaicaipuro,06,Tácata
+14,VE-M,Miranda,10,Guaicaipuro,07,Paracotos
+14,VE-M,Miranda,11,Independencia,01,Cartanal
+14,VE-M,Miranda,11,Independencia,02,Santa Teresa del Tuy
+14,VE-M,Miranda,12,Lander,01,La Democracia
+14,VE-M,Miranda,12,Lander,02,Ocumare del Tuy
+14,VE-M,Miranda,12,Lander,03,Santa Bárbara
+14,VE-M,Miranda,13,Los Salias,01,San Antonio de los Altos
+14,VE-M,Miranda,14,Páez,01,Río Chico
+14,VE-M,Miranda,14,Páez,02,El Guapo
+14,VE-M,Miranda,14,Páez,03,Tacarigua de la Laguna
+14,VE-M,Miranda,14,Páez,04,Paparo
+14,VE-M,Miranda,14,Páez,05,San Fernando del Guapo
+14,VE-M,Miranda,15,Paz Castillo,01,Santa Lucía del Tuy
+14,VE-M,Miranda,16,Pedro Gual,01,Cúpira
+14,VE-M,Miranda,16,Pedro Gual,02,Machurucuto
+14,VE-M,Miranda,17,Plaza,01,Guarenas
+14,VE-M,Miranda,18,Simón Bolívar,01,San Antonio de Yare
+14,VE-M,Miranda,18,Simón Bolívar,02,San Francisco de Yare
+14,VE-M,Miranda,19,Sucre,01,Leoncio Martínez
+14,VE-M,Miranda,19,Sucre,02,Petare
+14,VE-M,Miranda,19,Sucre,03,Caucagüita
+14,VE-M,Miranda,19,Sucre,04,Filas de Mariche
+14,VE-M,Miranda,19,Sucre,05,La Dolorita
+14,VE-M,Miranda,20,Urdaneta,01,Cúa
+14,VE-M,Miranda,20,Urdaneta,02,Nueva Cúa
+14,VE-M,Miranda,21,Zamora,01,Guatire
+14,VE-M,Miranda,21,Zamora,02,Bolívar
+15,VE-N,Monagas,01,Acosta,01,San Antonio de Maturín
+15,VE-N,Monagas,01,Acosta,02,San Francisco de Maturín
+15,VE-N,Monagas,02,Aguasay,01,Aguasay
+15,VE-N,Monagas,03,Bolívar,01,Caripito
+15,VE-N,Monagas,04,Caripe,01,El Guácharo
+15,VE-N,Monagas,04,Caripe,02,La Guanota
+15,VE-N,Monagas,04,Caripe,03,Sabana de Piedra
+15,VE-N,Monagas,04,Caripe,04,San Agustín
+15,VE-N,Monagas,04,Caripe,05,Teresen
+15,VE-N,Monagas,04,Caripe,06,Caripe
+15,VE-N,Monagas,05,Cedeño,01,Areo
+15,VE-N,Monagas,05,Cedeño,02,Capital Cedeño
+15,VE-N,Monagas,05,Cedeño,03,San Félix de Cantalicio
+15,VE-N,Monagas,05,Cedeño,04,Viento Fresco
+15,VE-N,Monagas,06,Ezequiel Zamora,01,El Tejero
+15,VE-N,Monagas,06,Ezequiel Zamora,02,Punta de Mata
+15,VE-N,Monagas,07,Libertador,01,Chaguaramas
+15,VE-N,Monagas,07,Libertador,02,Las Alhuacas
+15,VE-N,Monagas,07,Libertador,03,Tabasca
+15,VE-N,Monagas,07,Libertador,04,Temblador
+15,VE-N,Monagas,08,Maturín,01,Alto de los Godos
+15,VE-N,Monagas,08,Maturín,02,Boquerón
+15,VE-N,Monagas,08,Maturín,03,Las Cocuizas
+15,VE-N,Monagas,08,Maturín,04,La Cruz
+15,VE-N,Monagas,08,Maturín,05,San Simón
+15,VE-N,Monagas,08,Maturín,06,El Corozo
+15,VE-N,Monagas,08,Maturín,07,El Furrial
+15,VE-N,Monagas,08,Maturín,08,Jusepín
+15,VE-N,Monagas,08,Maturín,09,La Pica
+15,VE-N,Monagas,08,Maturín,10,San Vicente
+15,VE-N,Monagas,09,Piar,01,Aparicio
+15,VE-N,Monagas,09,Piar,02,Aragua de Maturín
+15,VE-N,Monagas,09,Piar,03,Chaguamal
+15,VE-N,Monagas,09,Piar,04,El Pinto
+15,VE-N,Monagas,09,Piar,05,Guanaguana
+15,VE-N,Monagas,09,Piar,06,La Toscana
+15,VE-N,Monagas,09,Piar,07,Taguaya
+15,VE-N,Monagas,10,Punceres,01,Cachipo
+15,VE-N,Monagas,10,Punceres,02,Quiriquire
+15,VE-N,Monagas,11,Santa Bárbara,01,Santa Bárbara
+15,VE-N,Monagas,12,Sotillo,01,Barrancas
+15,VE-N,Monagas,12,Sotillo,02,Los Barrancos de Fajardo
+15,VE-N,Monagas,13,Uracoa,01,Uracoa
+16,VE-O,Nueva Esparta,01,Antolín del Campo,01,Antolín del Campo
+16,VE-O,Nueva Esparta,02,Arismendi,01,Arismendi
+16,VE-O,Nueva Esparta,03,García,01,García
+16,VE-O,Nueva Esparta,03,García,02,Francisco Fajardo
+16,VE-O,Nueva Esparta,04,Gómez,01,Bolívar
+16,VE-O,Nueva Esparta,04,Gómez,02,Guevara
+16,VE-O,Nueva Esparta,04,Gómez,03,Matasiete
+16,VE-O,Nueva Esparta,04,Gómez,04,Santa Ana
+16,VE-O,Nueva Esparta,04,Gómez,05,Sucre
+16,VE-O,Nueva Esparta,05,Maneiro,01,Aguirre
+16,VE-O,Nueva Esparta,05,Maneiro,02,Maneiro
+16,VE-O,Nueva Esparta,06,Marcano,01,Adrián
+16,VE-O,Nueva Esparta,06,Marcano,02,Juan Griego
+16,VE-O,Nueva Esparta,06,Marcano,03,Yaguaraparo
+16,VE-O,Nueva Esparta,07,Mariño,01,Porlamar
+16,VE-O,Nueva Esparta,08,Península de Macanao,01,San Francisco de Macanao
+16,VE-O,Nueva Esparta,08,Península de Macanao,02,Boca de Río
+16,VE-O,Nueva Esparta,09,Tubores,01,Tubores
+16,VE-O,Nueva Esparta,09,Tubores,02,Los Baleales
+16,VE-O,Nueva Esparta,10,Villalba,01,Vicente Fuentes
+16,VE-O,Nueva Esparta,10,Villalba,02,Villalba
+16,VE-O,Nueva Esparta,11,Díaz,01,San Juan Bautista
+16,VE-O,Nueva Esparta,11,Díaz,02,Zabala
+17,VE-P,Portuguesa,01,Agua Blanca,01,Agua Blanca
+17,VE-P,Portuguesa,02,Araure,01,Capital Araure
+17,VE-P,Portuguesa,02,Araure,02,Río Acarigua
+17,VE-P,Portuguesa,03,Esteller,01,Capital Esteller
+17,VE-P,Portuguesa,03,Esteller,02,Uveral
+17,VE-P,Portuguesa,04,Guanare,01,Guanare
+17,VE-P,Portuguesa,04,Guanare,02,Córdoba
+17,VE-P,Portuguesa,04,Guanare,03,San José de la Montaña
+17,VE-P,Portuguesa,04,Guanare,04,San Juan de Guanaguanare
+17,VE-P,Portuguesa,04,Guanare,05,Virgen de la Coromoto
+17,VE-P,Portuguesa,05,Guanarito,01,Guanarito
+17,VE-P,Portuguesa,05,Guanarito,02,Trinidad de la Capilla
+17,VE-P,Portuguesa,05,Guanarito,03,Divina Pastora
+17,VE-P,Portuguesa,06,Monseñor José Vicente de Unda,01,Monseñor José Vicente de Unda
+17,VE-P,Portuguesa,06,Monseñor José Vicente de Unda,02,Peña Blanca
+17,VE-P,Portuguesa,07,Ospino,01,Capital Ospino
+17,VE-P,Portuguesa,07,Ospino,02,Aparición
+17,VE-P,Portuguesa,07,Ospino,03,La Estación
+17,VE-P,Portuguesa,08,Páez,01,Páez
+17,VE-P,Portuguesa,08,Páez,02,Payara
+17,VE-P,Portuguesa,08,Páez,03,Pimpinela
+17,VE-P,Portuguesa,08,Páez,04,Ramón Peraza
+17,VE-P,Portuguesa,09,Papelón,01,Papelón
+17,VE-P,Portuguesa,09,Papelón,02,Caño Delgadito
+17,VE-P,Portuguesa,10,San Genaro de Boconoíto,01,San Genaro de Boconoito
+17,VE-P,Portuguesa,10,San Genaro de Boconoíto,02,Antolín Tovar
+17,VE-P,Portuguesa,11,San Rafael de Onoto,01,San Rafael de Onoto
+17,VE-P,Portuguesa,11,San Rafael de Onoto,02,Santa Fe
+17,VE-P,Portuguesa,11,San Rafael de Onoto,03,Thermo Morles
+17,VE-P,Portuguesa,12,Santa Rosalía,01,Santa Rosalía
+17,VE-P,Portuguesa,12,Santa Rosalía,02,Florida
+17,VE-P,Portuguesa,13,Sucre,01,Sucre
+17,VE-P,Portuguesa,13,Sucre,02,Concepción
+17,VE-P,Portuguesa,13,Sucre,03,San Rafael de Palo Alzado
+17,VE-P,Portuguesa,13,Sucre,04,Uvencio Antonio Velásquez
+17,VE-P,Portuguesa,13,Sucre,05,San José de Saguaz
+17,VE-P,Portuguesa,13,Sucre,06,Villa Rosa
+17,VE-P,Portuguesa,14,Turén,01,Turén
+17,VE-P,Portuguesa,14,Turén,02,Canelones
+17,VE-P,Portuguesa,14,Turén,03,Santa Cruz
+17,VE-P,Portuguesa,14,Turén,04,San Isidro Labrador
+18,VE-R,Sucre,01,Andrés Eloy Blanco,01,Mariño
+18,VE-R,Sucre,01,Andrés Eloy Blanco,02,Rómulo Gallegos
+18,VE-R,Sucre,02,Andrés Mata,01,San José de Aerocuar
+18,VE-R,Sucre,02,Andrés Mata,02,Tavera Acosta
+18,VE-R,Sucre,03,Arismendi,01,Río Caribe
+18,VE-R,Sucre,03,Arismendi,02,Antonio José de Sucre
+18,VE-R,Sucre,03,Arismendi,03,El Morro de Puerto Santo
+18,VE-R,Sucre,03,Arismendi,04,Puerto Santo
+18,VE-R,Sucre,03,Arismendi,05,San Juan de las Galdonas
+18,VE-R,Sucre,04,Benítez,01,El Pilar
+18,VE-R,Sucre,04,Benítez,02,El Rincón
+18,VE-R,Sucre,04,Benítez,03,General Francisco Antonio Váquez
+18,VE-R,Sucre,04,Benítez,04,Guaraúnos
+18,VE-R,Sucre,04,Benítez,05,Tunapuicito
+18,VE-R,Sucre,04,Benítez,06,Unión
+18,VE-R,Sucre,05,Bermúdez,01,Santa Catalina
+18,VE-R,Sucre,05,Bermúdez,02,Santa Rosa
+18,VE-R,Sucre,05,Bermúdez,03,Santa Teresa
+18,VE-R,Sucre,05,Bermúdez,04,Bolívar
+18,VE-R,Sucre,05,Bermúdez,05,Maracapana
+18,VE-R,Sucre,06,Bolívar,01,Marigüitar
+18,VE-R,Sucre,07,Cajigal,01,Libertad
+18,VE-R,Sucre,07,Cajigal,02,El Paujil
+18,VE-R,Sucre,07,Cajigal,03,Yaguaraparo
+18,VE-R,Sucre,08,Cruz Salmerón Acosta,01,Cruz Salmerón Acosta
+18,VE-R,Sucre,08,Cruz Salmerón Acosta,02,Chacopata
+18,VE-R,Sucre,08,Cruz Salmerón Acosta,03,Manicuare
+18,VE-R,Sucre,09,Libertador,01,Tunapuy
+18,VE-R,Sucre,09,Libertador,02,Campo Elías
+18,VE-R,Sucre,10,Mariño,01,Irapa
+18,VE-R,Sucre,10,Mariño,02,Campo Claro
+18,VE-R,Sucre,10,Mariño,03,Maraval
+18,VE-R,Sucre,10,Mariño,04,San Antonio de Irapa
+18,VE-R,Sucre,10,Mariño,05,Soro
+18,VE-R,Sucre,11,Mejía,01,Mejía
+18,VE-R,Sucre,12,Montes,01,Cumanacoa
+18,VE-R,Sucre,12,Montes,02,Arenas
+18,VE-R,Sucre,12,Montes,03,Aricagua
+18,VE-R,Sucre,12,Montes,04,Cogollar
+18,VE-R,Sucre,12,Montes,05,San Fernando
+18,VE-R,Sucre,12,Montes,06,San Lorenzo
+18,VE-R,Sucre,13,Ribero,01,Villa Frontado (Muelle de Cariaco)
+18,VE-R,Sucre,13,Ribero,02,Catuaro
+18,VE-R,Sucre,13,Ribero,03,Rendón
+18,VE-R,Sucre,13,Ribero,04,San Cruz
+18,VE-R,Sucre,13,Ribero,05,Santa María
+18,VE-R,Sucre,14,Sucre,01,Altagracia
+18,VE-R,Sucre,14,Sucre,02,Santa Inés
+18,VE-R,Sucre,14,Sucre,03,Valentín Valiente
+18,VE-R,Sucre,14,Sucre,04,Ayacucho
+18,VE-R,Sucre,14,Sucre,05,San Juan
+18,VE-R,Sucre,14,Sucre,06,Raúl Leoni
+18,VE-R,Sucre,14,Sucre,07,Gran Mariscal
+18,VE-R,Sucre,15,Valdéz,01,Cristóbal Colón
+18,VE-R,Sucre,15,Valdéz,02,Bideau
+18,VE-R,Sucre,15,Valdéz,03,Punta de Piedras
+18,VE-R,Sucre,15,Valdéz,04,Güiria
+19,VE-S,Táchira,01,Andrés Bello,01,Andrés Bello
+19,VE-S,Táchira,02,Antonio Rómulo Costa,01,Antonio Rómulo Costa
+19,VE-S,Táchira,03,Ayacucho,01,Ayacucho
+19,VE-S,Táchira,03,Ayacucho,02,Rivas Berti
+19,VE-S,Táchira,03,Ayacucho,03,San Pedro del Río
+19,VE-S,Táchira,04,Bolívar,01,Bolívar
+19,VE-S,Táchira,04,Bolívar,02,Palotal
+19,VE-S,Táchira,04,Bolívar,03,General Juan Vicente Gómez
+19,VE-S,Táchira,04,Bolívar,04,Isaías Medina Angarita
+19,VE-S,Táchira,05,Cárdenas,01,Cárdenas
+19,VE-S,Táchira,05,Cárdenas,02,Amenodoro Ángel Lamus
+19,VE-S,Táchira,05,Cárdenas,03,La Florida
+19,VE-S,Táchira,06,Córdoba,01,Córdoba
+19,VE-S,Táchira,07,Fernández Feo,01,Fernández Feo
+19,VE-S,Táchira,07,Fernández Feo,02,Alberto Adriani
+19,VE-S,Táchira,07,Fernández Feo,03,Santo Domingo
+19,VE-S,Táchira,08,Francisco de Miranda,01,Francisco de Miranda
+19,VE-S,Táchira,09,García de Hevia,01,García de Hevia
+19,VE-S,Táchira,09,García de Hevia,02,Boca de Grita
+19,VE-S,Táchira,09,García de Hevia,03,José Antonio Páez
+19,VE-S,Táchira,10,Guásimos,01,Guásimos
+19,VE-S,Táchira,11,Independencia,01,Independencia
+19,VE-S,Táchira,11,Independencia,02,Juan Germán Roscio
+19,VE-S,Táchira,11,Independencia,03,Román Cárdenas
+19,VE-S,Táchira,12,Jáuregui,01,Jáuregui
+19,VE-S,Táchira,12,Jáuregui,02,Emilio Constantino Guerrero
+19,VE-S,Táchira,12,Jáuregui,03,Monseñor Miguel Antonio Salas
+19,VE-S,Táchira,13,José María Vargas,01,José María Vargas
+19,VE-S,Táchira,14,Junín,01,Junín
+19,VE-S,Táchira,14,Junín,02,La Petrólea
+19,VE-S,Táchira,14,Junín,03,Quinimarí
+19,VE-S,Táchira,14,Junín,04,Bramón
+19,VE-S,Táchira,15,Libertad,01,Libertad
+19,VE-S,Táchira,15,Libertad,02,Cipriano Castro
+19,VE-S,Táchira,15,Libertad,03,Manuel Felipe Rugeles
+19,VE-S,Táchira,16,Libertador,01,Libertador
+19,VE-S,Táchira,16,Libertador,02,Doradas
+19,VE-S,Táchira,16,Libertador,03,Emeterio Ochoa
+19,VE-S,Táchira,16,Libertador,04,San Joaquín de Navay
+19,VE-S,Táchira,17,Lobatera,01,Lobatera
+19,VE-S,Táchira,17,Lobatera,02,Constitución
+19,VE-S,Táchira,18,Michelena,01,Michelena
+19,VE-S,Táchira,19,Panamericano,01,Panamericano
+19,VE-S,Táchira,19,Panamericano,02,La Palmita
+19,VE-S,Táchira,20,Pedro María Ureña,01,Pedro María Ureña
+19,VE-S,Táchira,20,Pedro María Ureña,02,Nueva Arcadia
+19,VE-S,Táchira,21,Rafael Urdaneta,01,Delicias
+19,VE-S,Táchira,21,Rafael Urdaneta,02,Pecaya
+19,VE-S,Táchira,22,Samuel Darío Maldonado,01,Samuel Darío Maldonado
+19,VE-S,Táchira,22,Samuel Darío Maldonado,02,Boconó
+19,VE-S,Táchira,22,Samuel Darío Maldonado,03,Hernández
+19,VE-S,Táchira,23,San Cristóbal,01,La Concordia
+19,VE-S,Táchira,23,San Cristóbal,02,San Juan Bautista
+19,VE-S,Táchira,23,San Cristóbal,03,Pedro María Morantes
+19,VE-S,Táchira,23,San Cristóbal,04,San Sebastián
+19,VE-S,Táchira,23,San Cristóbal,05,Dr. Francisco Romero Lobo
+19,VE-S,Táchira,24,Seboruco,01,Seboruco
+19,VE-S,Táchira,25,Simón Rodríguez,01,Simón Rodríguez
+19,VE-S,Táchira,26,Sucre,01,Sucre
+19,VE-S,Táchira,26,Sucre,02,Eleazar López Contreras
+19,VE-S,Táchira,26,Sucre,03,San Pablo
+19,VE-S,Táchira,27,Torbes,01,Torbes
+19,VE-S,Táchira,28,Uribante,01,Uribante
+19,VE-S,Táchira,28,Uribante,02,Cárdenas
+19,VE-S,Táchira,28,Uribante,03,Juan Pablo Peñalosa
+19,VE-S,Táchira,28,Uribante,04,Potosí
+19,VE-S,Táchira,29,San Judas Tadeo,01,San Judas Tadeo
+20,VE-T,Trujillo,01,Andrés Bello,01,Araguaney
+20,VE-T,Trujillo,01,Andrés Bello,02,El Jaguito
+20,VE-T,Trujillo,01,Andrés Bello,03,La Esperanza
+20,VE-T,Trujillo,01,Andrés Bello,04,Santa Isabel
+20,VE-T,Trujillo,02,Boconó,01,Boconó
+20,VE-T,Trujillo,02,Boconó,02,El Carmen
+20,VE-T,Trujillo,02,Boconó,03,Mosquey
+20,VE-T,Trujillo,02,Boconó,04,Ayacucho
+20,VE-T,Trujillo,02,Boconó,05,Burbusay
+20,VE-T,Trujillo,02,Boconó,06,General Ribas
+20,VE-T,Trujillo,02,Boconó,07,Guaramacal
+20,VE-T,Trujillo,02,Boconó,08,Vega de Guaramacal
+20,VE-T,Trujillo,02,Boconó,09,Monseñor Jáuregui
+20,VE-T,Trujillo,02,Boconó,10,Rafael Rangel
+20,VE-T,Trujillo,02,Boconó,11,San Miguel
+20,VE-T,Trujillo,02,Boconó,12,San José
+20,VE-T,Trujillo,03,Bolívar,01,Sabana Grande
+20,VE-T,Trujillo,03,Bolívar,02,Cheregüé
+20,VE-T,Trujillo,03,Bolívar,03,Granados
+20,VE-T,Trujillo,04,Candelaria,01,Arnoldo Gabaldón
+20,VE-T,Trujillo,04,Candelaria,02,Bolivia
+20,VE-T,Trujillo,04,Candelaria,03,Carrillo
+20,VE-T,Trujillo,04,Candelaria,04,Cegarra
+20,VE-T,Trujillo,04,Candelaria,05,Chejendé
+20,VE-T,Trujillo,04,Candelaria,06,Manuel Salvador Ulloa
+20,VE-T,Trujillo,04,Candelaria,07,San José
+20,VE-T,Trujillo,05,Carache,01,Carache
+20,VE-T,Trujillo,05,Carache,02,La Concepción
+20,VE-T,Trujillo,05,Carache,03,Cuicas
+20,VE-T,Trujillo,05,Carache,04,Panamericana
+20,VE-T,Trujillo,05,Carache,05,Santa Cruz
+20,VE-T,Trujillo,06,Escuque,01,Escuque
+20,VE-T,Trujillo,06,Escuque,02,La Unión
+20,VE-T,Trujillo,06,Escuque,03,Santa Rita
+20,VE-T,Trujillo,06,Escuque,04,Sabana Libre
+20,VE-T,Trujillo,07,José Felipe Márquez Cañizalez,01,El Socorro
+20,VE-T,Trujillo,07,José Felipe Márquez Cañizalez,02,Los Caprichos
+20,VE-T,Trujillo,07,José Felipe Márquez Cañizalez,03,Antonio José de Sucre
+20,VE-T,Trujillo,08,Juan Vicente Campos Elías,01,Campo Elías
+20,VE-T,Trujillo,08,Juan Vicente Campos Elías,02,Arnoldo Gabaldón
+20,VE-T,Trujillo,09,La Ceiba,01,Santa Apolonia
+20,VE-T,Trujillo,09,La Ceiba,02,El Progreso
+20,VE-T,Trujillo,09,La Ceiba,03,La Ceiba
+20,VE-T,Trujillo,09,La Ceiba,04,Tres de Febrero
+20,VE-T,Trujillo,10,Miranda,01,El Dividive
+20,VE-T,Trujillo,10,Miranda,02,Agua Santa
+20,VE-T,Trujillo,10,Miranda,03,Agua Caliente
+20,VE-T,Trujillo,10,Miranda,04,El Cenizo
+20,VE-T,Trujillo,10,Miranda,05,Valerita
+20,VE-T,Trujillo,11,Monte Carmelo,01,Monte Carmelo
+20,VE-T,Trujillo,11,Monte Carmelo,02,Buena Vista
+20,VE-T,Trujillo,11,Monte Carmelo,03,Santa María del Horcón
+20,VE-T,Trujillo,12,Motatán,01,Motatán
+20,VE-T,Trujillo,12,Motatán,02,El Baño
+20,VE-T,Trujillo,12,Motatán,03,Jalisco
+20,VE-T,Trujillo,13,Pampán,01,Pampán
+20,VE-T,Trujillo,13,Pampán,02,Flor de Patria
+20,VE-T,Trujillo,13,Pampán,03,La Paz
+20,VE-T,Trujillo,13,Pampán,04,Santa Ana
+20,VE-T,Trujillo,14,Pampanito,01,Pampanito
+20,VE-T,Trujillo,14,Pampanito,02,La Concepción
+20,VE-T,Trujillo,14,Pampanito,03,Pampanito II
+20,VE-T,Trujillo,15,Rafael Rangel,01,Betijoque
+20,VE-T,Trujillo,15,Rafael Rangel,02,José Gregorio Hernández
+20,VE-T,Trujillo,15,Rafael Rangel,03,La Pueblita
+20,VE-T,Trujillo,15,Rafael Rangel,04,Los Cedros
+20,VE-T,Trujillo,16,San Rafael de Carvajal,01,Carvajal
+20,VE-T,Trujillo,16,San Rafael de Carvajal,02,Campo Alegre
+20,VE-T,Trujillo,16,San Rafael de Carvajal,03,Antonio Nicolás Briceño
+20,VE-T,Trujillo,16,San Rafael de Carvajal,04,José Leonardo Suárez
+20,VE-T,Trujillo,17,Sucre,01,Sabana de Mendoza
+20,VE-T,Trujillo,17,Sucre,02,Junín
+20,VE-T,Trujillo,17,Sucre,03,Valmore Rodríguez
+20,VE-T,Trujillo,17,Sucre,04,El Paraíso
+20,VE-T,Trujillo,18,Trujillo,01,Andrés Linares
+20,VE-T,Trujillo,18,Trujillo,02,Chiquinquirá
+20,VE-T,Trujillo,18,Trujillo,03,Cristóbal Mendoza
+20,VE-T,Trujillo,18,Trujillo,04,Cruz Carrillo
+20,VE-T,Trujillo,18,Trujillo,05,Matriz
+20,VE-T,Trujillo,18,Trujillo,06,Monseñor Carrillo
+20,VE-T,Trujillo,18,Trujillo,07,Tres Esquinas
+20,VE-T,Trujillo,19,Urdaneta,01,Cabimbú
+20,VE-T,Trujillo,19,Urdaneta,02,Jajó
+20,VE-T,Trujillo,19,Urdaneta,03,La Mesa de Esnujaque
+20,VE-T,Trujillo,19,Urdaneta,04,Santiago
+20,VE-T,Trujillo,19,Urdaneta,05,Tuñame
+20,VE-T,Trujillo,19,Urdaneta,06,La Quebrada
+20,VE-T,Trujillo,20,Valera,01,Juan Ignacio Montilla
+20,VE-T,Trujillo,20,Valera,02,La Beatriz
+20,VE-T,Trujillo,20,Valera,03,La Puerta
+20,VE-T,Trujillo,20,Valera,04,Mendoza del Valle de Momboy
+20,VE-T,Trujillo,20,Valera,05,Mercedes Díaz
+20,VE-T,Trujillo,20,Valera,06,San Luis
+21,VE-X,La Guaira,01,Vargas,01,Caraballeda
+21,VE-X,La Guaira,01,Vargas,02,Carayaca
+21,VE-X,La Guaira,01,Vargas,03,Carlos Soublette
+21,VE-X,La Guaira,01,Vargas,04,Caruao Chuspa
+21,VE-X,La Guaira,01,Vargas,05,Catia La Mar
+21,VE-X,La Guaira,01,Vargas,06,El Junko
+21,VE-X,La Guaira,01,Vargas,07,La Guaira
+21,VE-X,La Guaira,01,Vargas,08,Macuto
+21,VE-X,La Guaira,01,Vargas,09,Maiquetía
+21,VE-X,La Guaira,01,Vargas,10,Naiguatá
+21,VE-X,La Guaira,01,Vargas,11,Urimare
+22,VE-U,Yaracuy,01,Arístides Bastidas,01,Arístides Bastidas
+22,VE-U,Yaracuy,02,Bolívar,01,Bolívar
+22,VE-U,Yaracuy,03,Bruzual,01,Chivacoa
+22,VE-U,Yaracuy,03,Bruzual,02,Campo Elías
+22,VE-U,Yaracuy,04,Cocorote,01,Cocorote
+22,VE-U,Yaracuy,05,Independencia,01,Independencia
+22,VE-U,Yaracuy,06,José Antonio Páez,01,José Antonio Páez
+22,VE-U,Yaracuy,07,La Trinidad,01,La Trinidad
+22,VE-U,Yaracuy,08,Manuel Monge,01,Manuel Monge
+22,VE-U,Yaracuy,09,Nirgua,01,Salóm
+22,VE-U,Yaracuy,09,Nirgua,02,Temerla
+22,VE-U,Yaracuy,09,Nirgua,03,Nirgua
+22,VE-U,Yaracuy,10,Peña,01,San Andrés
+22,VE-U,Yaracuy,10,Peña,02,Yaritagua
+22,VE-U,Yaracuy,11,San Felipe,01,San Javier
+22,VE-U,Yaracuy,11,San Felipe,02,Albarico
+22,VE-U,Yaracuy,11,San Felipe,03,San Felipe
+22,VE-U,Yaracuy,12,Sucre,01,Sucre
+22,VE-U,Yaracuy,13,Urachiche,01,Urachiche
+22,VE-U,Yaracuy,14,José Joaquín Veroes,01,El Guayabo
+22,VE-U,Yaracuy,14,José Joaquín Veroes,02,Farriar
+23,VE-V,Zulia,01,Almirante Padilla,01,Isla de Toas
+23,VE-V,Zulia,01,Almirante Padilla,02,Monagas
+23,VE-V,Zulia,02,Baralt,01,San Timoteo
+23,VE-V,Zulia,02,Baralt,02,General Urdaneta
+23,VE-V,Zulia,02,Baralt,03,Libertador
+23,VE-V,Zulia,02,Baralt,04,Marcelino Briceño
+23,VE-V,Zulia,02,Baralt,05,Pueblo Nuevo
+23,VE-V,Zulia,02,Baralt,06,Manuel Guanipa Matos
+23,VE-V,Zulia,03,Cabimas,01,Ambrosio
+23,VE-V,Zulia,03,Cabimas,02,Carmen Herrera
+23,VE-V,Zulia,03,Cabimas,03,La Rosa
+23,VE-V,Zulia,03,Cabimas,04,Germán Ríos Linares
+23,VE-V,Zulia,03,Cabimas,05,San Benito
+23,VE-V,Zulia,03,Cabimas,06,Rómulo Betancourt
+23,VE-V,Zulia,03,Cabimas,07,Jorge Hernández
+23,VE-V,Zulia,03,Cabimas,08,Punta Gorda
+23,VE-V,Zulia,03,Cabimas,09,Arístides Calvani
+23,VE-V,Zulia,04,Catatumbo,01,Encontrados
+23,VE-V,Zulia,04,Catatumbo,02,Udón Pérez
+23,VE-V,Zulia,05,Colón,01,Moralito
+23,VE-V,Zulia,05,Colón,02,San Carlos del Zulia
+23,VE-V,Zulia,05,Colón,03,Santa Cruz del Zulia
+23,VE-V,Zulia,05,Colón,04,Santa Bárbara
+23,VE-V,Zulia,05,Colón,05,Urribarrí
+23,VE-V,Zulia,06,Francisco Javier Pulgar,01,Carlos Quevedo
+23,VE-V,Zulia,06,Francisco Javier Pulgar,02,Francisco Javier Pulgar
+23,VE-V,Zulia,06,Francisco Javier Pulgar,03,Simón Rodríguez
+23,VE-V,Zulia,06,Francisco Javier Pulgar,04,Guamo-Gavilanes
+23,VE-V,Zulia,07,Páez,01,Sinamaica
+23,VE-V,Zulia,07,Páez,02,Alta Guajira
+23,VE-V,Zulia,07,Páez,03,Elías Sánchez Rubio
+23,VE-V,Zulia,07,Páez,04,Guajira
+23,VE-V,Zulia,08,Jesús Enrique Losada,01,La Concepción
+23,VE-V,Zulia,08,Jesús Enrique Losada,02,San José
+23,VE-V,Zulia,08,Jesús Enrique Losada,03,Mariano Parra León
+23,VE-V,Zulia,08,Jesús Enrique Losada,04,José Ramón Yépez
+23,VE-V,Zulia,09,Jesús María Semprún,01,Jesús María Semprún
+23,VE-V,Zulia,09,Jesús María Semprún,02,Barí
+23,VE-V,Zulia,10,La Cañada de Urdaneta,01,Concepción
+23,VE-V,Zulia,10,La Cañada de Urdaneta,02,Andrés Bello
+23,VE-V,Zulia,10,La Cañada de Urdaneta,03,Chiquinquirá
+23,VE-V,Zulia,10,La Cañada de Urdaneta,04,El Carmelo
+23,VE-V,Zulia,10,La Cañada de Urdaneta,05,Potreritos
+23,VE-V,Zulia,11,Lagunillas,01,Libertad
+23,VE-V,Zulia,11,Lagunillas,02,Alonso de Ojeda
+23,VE-V,Zulia,11,Lagunillas,03,Venezuela
+23,VE-V,Zulia,11,Lagunillas,04,Eleazar López Contreras
+23,VE-V,Zulia,11,Lagunillas,05,Campo Lara
+23,VE-V,Zulia,12,Machiques de Perijá,01,Bartolomé de las Casas
+23,VE-V,Zulia,12,Machiques de Perijá,02,Libertad
+23,VE-V,Zulia,12,Machiques de Perijá,03,Río Negro
+23,VE-V,Zulia,12,Machiques de Perijá,04,San José de Perijá
+23,VE-V,Zulia,13,Mara,01,San Rafael
+23,VE-V,Zulia,13,Mara,02,La Sierrita
+23,VE-V,Zulia,13,Mara,03,Las Parcelas
+23,VE-V,Zulia,13,Mara,04,Luis de Vicente
+23,VE-V,Zulia,13,Mara,05,Monseñor Marcos Sergio Godoy
+23,VE-V,Zulia,13,Mara,06,Ricaurte
+23,VE-V,Zulia,13,Mara,07,Tamare
+23,VE-V,Zulia,14,Maracaibo,01,Antonio Borjas Romero
+23,VE-V,Zulia,14,Maracaibo,02,Bolívar
+23,VE-V,Zulia,14,Maracaibo,03,Cacique Mara
+23,VE-V,Zulia,14,Maracaibo,04,Carracciolo Parra Pérez
+23,VE-V,Zulia,14,Maracaibo,05,Cecilio Acosta
+23,VE-V,Zulia,14,Maracaibo,06,Cristo de Aranza
+23,VE-V,Zulia,14,Maracaibo,07,Coquivacoa
+23,VE-V,Zulia,14,Maracaibo,08,Chiquinquirá
+23,VE-V,Zulia,14,Maracaibo,09,Francisco Eugenio Bustamante
+23,VE-V,Zulia,14,Maracaibo,10,Idelfonzo Vásquez
+23,VE-V,Zulia,14,Maracaibo,11,Juana de Ávila
+23,VE-V,Zulia,14,Maracaibo,12,Luis Hurtado Higuera
+23,VE-V,Zulia,14,Maracaibo,13,Manuel Dagnino
+23,VE-V,Zulia,14,Maracaibo,14,Olegario Villalobos
+23,VE-V,Zulia,14,Maracaibo,15,Raúl Leoni
+23,VE-V,Zulia,14,Maracaibo,16,Santa Lucía
+23,VE-V,Zulia,14,Maracaibo,17,Venancio Pulgar
+23,VE-V,Zulia,14,Maracaibo,18,San Isidro
+23,VE-V,Zulia,15,Miranda,01,Altagracia
+23,VE-V,Zulia,15,Miranda,02,Faría
+23,VE-V,Zulia,15,Miranda,03,Ana María Campos
+23,VE-V,Zulia,15,Miranda,04,San Antonio
+23,VE-V,Zulia,15,Miranda,05,San José
+23,VE-V,Zulia,16,Rosario de Perijá,01,Donaldo García
+23,VE-V,Zulia,16,Rosario de Perijá,02,El Rosario
+23,VE-V,Zulia,16,Rosario de Perijá,03,Sixto Zambrano
+23,VE-V,Zulia,17,San Francisco,01,San Francisco
+23,VE-V,Zulia,17,San Francisco,02,El Bajo
+23,VE-V,Zulia,17,San Francisco,03,Domitila Flores
+23,VE-V,Zulia,17,San Francisco,04,Francisco Ochoa
+23,VE-V,Zulia,17,San Francisco,05,Los Cortijos
+23,VE-V,Zulia,17,San Francisco,06,Marcial Hernández
+23,VE-V,Zulia,18,Santa Rita,01,Santa Rita
+23,VE-V,Zulia,18,Santa Rita,02,El Mene
+23,VE-V,Zulia,18,Santa Rita,03,Pedro Lucas Urribarrí
+23,VE-V,Zulia,18,Santa Rita,04,José Cenobio Urribarrí
+23,VE-V,Zulia,19,Simón Bolívar,01,Rafael Maria Baralt
+23,VE-V,Zulia,19,Simón Bolívar,02,Manuel Manrique
+23,VE-V,Zulia,19,Simón Bolívar,03,Rafael Urdaneta
+23,VE-V,Zulia,20,Sucre,01,Bobures
+23,VE-V,Zulia,20,Sucre,02,Gibraltar
+23,VE-V,Zulia,20,Sucre,03,Heras
+23,VE-V,Zulia,20,Sucre,04,Monseñor Arturo Álvarez
+23,VE-V,Zulia,20,Sucre,05,Rómulo Gallegos
+23,VE-V,Zulia,20,Sucre,06,El Batey
+23,VE-V,Zulia,21,Valmore Rodríguez,01,Rafael Urdaneta
+23,VE-V,Zulia,21,Valmore Rodríguez,02,La Victoria
+23,VE-V,Zulia,21,Valmore Rodríguez,03,Raúl Cuenca
+24,VE-A,Distrito Capital,01,Libertador,01,Altagracia
+24,VE-A,Distrito Capital,01,Libertador,02,Antímano
+24,VE-A,Distrito Capital,01,Libertador,03,Caricuao
+24,VE-A,Distrito Capital,01,Libertador,04,Catedral
+24,VE-A,Distrito Capital,01,Libertador,05,Coche
+24,VE-A,Distrito Capital,01,Libertador,06,El Junquito
+24,VE-A,Distrito Capital,01,Libertador,07,El Paraíso
+24,VE-A,Distrito Capital,01,Libertador,08,El Recreo
+24,VE-A,Distrito Capital,01,Libertador,09,El Valle
+24,VE-A,Distrito Capital,01,Libertador,10,La Candelaria
+24,VE-A,Distrito Capital,01,Libertador,11,La Pastora
+24,VE-A,Distrito Capital,01,Libertador,12,La Vega
+24,VE-A,Distrito Capital,01,Libertador,13,Macarao
+24,VE-A,Distrito Capital,01,Libertador,14,San Agustín
+24,VE-A,Distrito Capital,01,Libertador,15,San Bernardino
+24,VE-A,Distrito Capital,01,Libertador,16,San José
+24,VE-A,Distrito Capital,01,Libertador,17,San Juan
+24,VE-A,Distrito Capital,01,Libertador,18,San Pedro
+24,VE-A,Distrito Capital,01,Libertador,19,Santa Rosalía
+24,VE-A,Distrito Capital,01,Libertador,20,Santa Teresa
+24,VE-A,Distrito Capital,01,Libertador,21,Sucre (Catia)
+24,VE-A,Distrito Capital,01,Libertador,22,23 de enero
+25,VE-W,Dependencias Federales,01,Dependencias Federales,01,Dependencias Federales

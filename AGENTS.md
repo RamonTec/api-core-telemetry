@@ -42,3 +42,15 @@ commit). `/sdd-status` para ver el siguiente task.
 - Las copias se generan con `pnpm sdd:sync`. **Nunca** edites las copias.
 - Los artefactos propios del agente no sustituyen a `docs/specs/**`. El estado oficial vive solo ahí.
 - Un task por conversación nueva. No trabajes en paralelo sobre el mismo spec desde dos agentes.
+
+## Piloto Spec Kit (desde 2026-12-29)
+
+- core-service pilota GitHub Spec Kit v1.5.1: features nuevos en `specs/<NNN-slug>/` (misma
+  identidad del ROADMAP), reglas en `.specify/memory/constitution.md` (reflejo de este archivo),
+  skills `speckit-*` en `.agents/skills/` (codex `$speckit-*`, agy `/speckit-*`, gestionados por
+  `specify` — nunca editarlos a mano) y comandos `/speckit.*` en `.opencode/`.
+- Flujo con rotación anti-sesgo: specify=agy → clarify=agy+humano → plan+tasks=opencode →
+  analyze=codex → implement=codex (por task) → converge=opencode → verify=opencode. Quien escribe
+  un artefacto no lo gatea; quien implementa no verifica su código.
+- `docs/specs/` queda como histórico (001–007) y sede del ROADMAP (única cola de intake). El flujo
+  manual `.claude/commands/sdd-*.md` queda en pausa para features nuevos durante el piloto.

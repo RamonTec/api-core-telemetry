@@ -1,6 +1,7 @@
 import { type DynamicModule, Module } from '@nestjs/common';
 import { APP_FILTER } from '@nestjs/core';
 import type { DestinationStream } from 'pino';
+import { CatalogsModule } from './modules/catalogs/catalogs.module.js';
 import { AuditModule } from './shared/infrastructure/audit/audit.module.js';
 import { AuthModule } from './shared/infrastructure/auth/auth.module.js';
 import type { JwtVerifier } from './shared/infrastructure/auth/jwt-verifier.js';
@@ -35,6 +36,7 @@ export class AppModule {
         HealthModule,
         DatabaseModule,
         AuditModule,
+        CatalogsModule,
         LoggingModule.forRoot(config, logStream),
         AuthModule.forRoot(config.auth, overrides),
       ],

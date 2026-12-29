@@ -8,3 +8,57 @@ generator client {
 datasource db {
   provider = "mysql"
 }
+
+model State {
+  id             Int            @id
+  isoCode        String         @unique(map: "state_iso_code_key") @map("iso_code") @db.Char(4)
+  name           String         @unique(map: "state_name_key") @db.VarChar(80)
+  municipalities Municipality[]
+
+  @@map("state")
+}
+
+model Municipality {
+  id       Int      @id
+  stateId  Int      @map("state_id")
+  name     String   @db.VarChar(80)
+  state    State    @relation(fields: [stateId], references: [id], onDelete: Restrict)
+  parishes Parish[]
+
+  @@unique([stateId, name], map: "municipality_state_id_name_key")
+  @@map("municipality")
+}
+
+model Parish {
+  id             Int          @id
+  municipalityId Int          @map("municipality_id")
+  name           String       @db.VarChar(80)
+  municipality   Municipality @relation(fields: [municipalityId], references: [id], onDelete: Restrict)
+
+  @@unique([municipalityId, name], map: "parish_municipality_id_name_key")
+  @@map("parish")
+}
+
+model Industry {
+  id        String   @id @db.Char(36)
+  code      String   @unique(map: "industry_code_key") @db.VarChar(20)
+  name      String   @unique(map: "industry_name_key") @db.VarChar(120)
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now()) @map("created_at") @db.DateTime(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.DateTime(3)
+
+  @@map("industry")
+}
+
+model TermsVersion {
+  id          String   @id @db.Char(36)
+  version     String   @unique(map: "terms_version_version_key") @db.VarChar(20)
+  documentUrl String   @map("document_url") @db.VarChar(500)
+  contentHash String   @map("content_hash") @db.Char(64)
+  publishedAt DateTime @map("published_at") @db.DateTime(3)
+  createdAt   DateTime @default(now()) @map("created_at") @db.DateTime(3)
+
+  @@index([publishedAt], map: "terms_version_published_at_idx")
+  @@map("terms_version")
+}
+
